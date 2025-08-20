@@ -1,0 +1,5037 @@
+{
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "أَسَد",
+      "translation": "Lion",
+      "category": "Animals",
+      "image": "lion.jpg",
+      "voice_ar": "lion_ar.mp3",
+      "voice_en": "lion_en.mp3"
+    },
+    {
+      "id": 2,
+      "word": "قِطّ",
+      "translation": "Cat",
+      "category": "Animals",
+      "image": "cat.jpg",
+      "voice_ar": "cat_ar.mp3",
+      "voice_en": "cat_en.mp3"
+    },
+    {
+      "id": 3,
+      "word": "كَلْب",
+      "translation": "Dog",
+      "category": "Animals",
+      "image": "dog.jpg",
+      "voice_ar": "dog_ar.mp3",
+      "voice_en": "dog_en.mp3"
+    },
+    {
+      "id": 4,
+      "word": "فِيل",
+      "translation": "Elephant",
+      "category": "Animals",
+      "image": "elephant.jpg",
+      "voice_ar": "elephant_ar.mp3",
+      "voice_en": "elephant_en.mp3"
+    },
+    {
+      "id": 5,
+      "word": "جَمَل",
+      "translation": "Camel",
+      "category": "Animals",
+      "image": "camel.jpg",
+      "voice_ar": "camel_ar.mp3",
+      "voice_en": "camel_en.mp3"
+    },
+    {
+      "id": 6,
+      "word": "خَرُوف",
+      "translation": "Sheep",
+      "category": "Animals",
+      "image": "sheep.jpg",
+      "voice_ar": "sheep_ar.mp3",
+      "voice_en": "sheep_en.mp3"
+    },
+    {
+      "id": 7,
+      "word": "بَقَرَة",
+      "translation": "Cow",
+      "category": "Animals",
+      "image": "cow.jpg",
+      "voice_ar": "cow_ar.mp3",
+      "voice_en": "cow_en.mp3"
+    },
+    {
+      "id": 8,
+      "word": "ثَعْلَب",
+      "translation": "Fox",
+      "category": "Animals",
+      "image": "fox.jpg",
+      "voice_ar": "fox_ar.mp3",
+      "voice_en": "fox_en.mp3"
+    },
+    {
+      "id": 9,
+      "word": "ذِئْب",
+      "translation": "Wolf",
+      "category": "Animals",
+      "image": "wolf.jpg",
+      "voice_ar": "wolf_ar.mp3",
+      "voice_en": "wolf_en.mp3"
+    },
+    {
+      "id": 10,
+      "word": "نَمِر",
+      "translation": "Tiger",
+      "category": "Animals",
+      "image": "tiger.jpg",
+      "voice_ar": "tiger_ar.mp3",
+      "voice_en": "tiger_en.mp3"
+    },
+    {
+      "id": 11,
+      "word": "دِيك",
+      "translation": "Rooster",
+      "category": "Animals",
+      "image": "rooster.jpg",
+      "voice_ar": "rooster_ar.mp3",
+      "voice_en": "rooster_en.mp3"
+    },
+    {
+      "id": 12,
+      "word": "بَطَّة",
+      "translation": "Duck",
+      "category": "Animals",
+      "image": "duck.jpg",
+      "voice_ar": "duck_ar.mp3",
+      "voice_en": "duck_en.mp3"
+    },
+    {
+      "id": 13,
+      "word": "دَجَاجَة",
+      "translation": "Chicken",
+      "category": "Animals",
+      "image": "chicken.jpg",
+      "voice_ar": "chicken_ar.mp3",
+      "voice_en": "chicken_en.mp3"
+    },
+    {
+      "id": 14,
+      "word": "عُصْفُور",
+      "translation": "Bird",
+      "category": "Animals",
+      "image": "bird.jpg",
+      "voice_ar": "bird_ar.mp3",
+      "voice_en": "bird_en.mp3"
+    },
+    {
+      "id": 15,
+      "word": "سَمَكَة",
+      "translation": "Fish",
+      "category": "Animals",
+      "image": "fish.jpg",
+      "voice_ar": "fish_ar.mp3",
+      "voice_en": "fish_en.mp3"
+    },
+    {
+      "id": 16,
+      "word": "فَأْر",
+      "translation": "Mouse",
+      "category": "Animals",
+      "image": "mouse.jpg",
+      "voice_ar": "mouse_ar.mp3",
+      "voice_en": "mouse_en.mp3"
+    },
+    {
+      "id": 17,
+      "word": "حِصَان",
+      "translation": "Horse",
+      "category": "Animals",
+      "image": "horse.jpg",
+      "voice_ar": "horse_ar.mp3",
+      "voice_en": "horse_en.mp3"
+    },
+    {
+      "id": 18,
+      "word": "حِمَار",
+      "translation": "Donkey",
+      "category": "Animals",
+      "image": "donkey.jpg",
+      "voice_ar": "donkey_ar.mp3",
+      "voice_en": "donkey_en.mp3"
+    },
+    {
+      "id": 19,
+      "word": "زَرَافَة",
+      "translation": "Giraffe",
+      "category": "Animals",
+      "image": "giraffe.jpg",
+      "voice_ar": "giraffe_ar.mp3",
+      "voice_en": "giraffe_en.mp3"
+    },
+    {
+      "id": 20,
+      "word": "تِمْسَاح",
+      "translation": "Crocodile",
+      "category": "Animals",
+      "image": "crocodile.jpg",
+      "voice_ar": "crocodile_ar.mp3",
+      "voice_en": "crocodile_en.mp3"
+    },
+    {
+      "id": 21,
+      "word": "تُفَّاحَة",
+      "translation": "Apple",
+      "category": "Fruits and Vegetables",
+      "image": "apple.jpg",
+      "voice_ar": "apple_ar.mp3",
+      "voice_en": "apple_en.mp3"
+    },
+    {
+      "id": 22,
+      "word": "مَوْز",
+      "translation": "Banana",
+      "category": "Fruits and Vegetables",
+      "image": "banana.jpg",
+      "voice_ar": "banana_ar.mp3",
+      "voice_en": "banana_en.mp3"
+    },
+    {
+      "id": 23,
+      "word": "بُرْتُقَال",
+      "translation": "Orange",
+      "category": "Fruits and Vegetables",
+      "image": "orange.jpg",
+      "voice_ar": "orange_ar.mp3",
+      "voice_en": "orange_en.mp3"
+    },
+    {
+      "id": 24,
+      "word": "عِنَب",
+      "translation": "Grapes",
+      "category": "Fruits and Vegetables",
+      "image": "grapes.jpg",
+      "voice_ar": "grapes_ar.mp3",
+      "voice_en": "grapes_en.mp3"
+    },
+    {
+      "id": 25,
+      "word": "فَرَاوِلَة",
+      "translation": "Strawberry",
+      "category": "Fruits and Vegetables",
+      "image": "strawberry.jpg",
+      "voice_ar": "strawberry_ar.mp3",
+      "voice_en": "strawberry_en.mp3"
+    },
+    {
+      "id": 26,
+      "word": "بِطِّيخ",
+      "translation": "Watermelon",
+      "category": "Fruits and Vegetables",
+      "image": "watermelon.jpg",
+      "voice_ar": "watermelon_ar.mp3",
+      "voice_en": "watermelon_en.mp3"
+    },
+    {
+      "id": 27,
+      "word": "شَمَّام",
+      "translation": "Melon",
+      "category": "Fruits and Vegetables",
+      "image": "melon.jpg",
+      "voice_ar": "melon_ar.mp3",
+      "voice_en": "melon_en.mp3"
+    },
+    {
+      "id": 28,
+      "word": "كُمَّثْرَى",
+      "translation": "Pear",
+      "category": "Fruits and Vegetables",
+      "image": "pear.jpg",
+      "voice_ar": "pear_ar.mp3",
+      "voice_en": "pear_en.mp3"
+    },
+    {
+      "id": 29,
+      "word": "خُوخ",
+      "translation": "Peach",
+      "category": "Fruits and Vegetables",
+      "image": "peach.jpg",
+      "voice_ar": "peach_ar.mp3",
+      "voice_en": "peach_en.mp3"
+    },
+    {
+      "id": 30,
+      "word": "أَفُوكَادُو",
+      "translation": "Avocado",
+      "category": "Fruits and Vegetables",
+      "image": "avocado.jpg",
+      "voice_ar": "avocado_ar.mp3",
+      "voice_en": "avocado_en.mp3"
+    },
+    {
+      "id": 31,
+      "word": "بَصَل",
+      "translation": "Onion",
+      "category": "Fruits and Vegetables",
+      "image": "onion.jpg",
+      "voice_ar": "onion_ar.mp3",
+      "voice_en": "onion_en.mp3"
+    },
+    {
+      "id": 32,
+      "word": "طَمَاطِم",
+      "translation": "Tomato",
+      "category": "Fruits and Vegetables",
+      "image": "tomato.jpg",
+      "voice_ar": "tomato_ar.mp3",
+      "voice_en": "tomato_en.mp3"
+    },
+    {
+      "id": 33,
+      "word": "جَزَر",
+      "translation": "Carrot",
+      "category": "Fruits and Vegetables",
+      "image": "carrot.jpg",
+      "voice_ar": "carrot_ar.mp3",
+      "voice_en": "carrot_en.mp3"
+    },
+    {
+      "id": 34,
+      "word": "خِيَار",
+      "translation": "Cucumber",
+      "category": "Fruits and Vegetables",
+      "image": "cucumber.jpg",
+      "voice_ar": "cucumber_ar.mp3",
+      "voice_en": "cucumber_en.mp3"
+    },
+    {
+      "id": 35,
+      "word": "فِلْفِل",
+      "translation": "Pepper",
+      "category": "Fruits and Vegetables",
+      "image": "pepper.jpg",
+      "voice_ar": "pepper_ar.mp3",
+      "voice_en": "pepper_en.mp3"
+    },
+    {
+      "id": 36,
+      "word": "ثُوم",
+      "translation": "Garlic",
+      "category": "Fruits and Vegetables",
+      "image": "garlic.jpg",
+      "voice_ar": "garlic_ar.mp3",
+      "voice_en": "garlic_en.mp3"
+    },
+    {
+      "id": 37,
+      "word": "ذُرَة",
+      "translation": "Corn",
+      "category": "Fruits and Vegetables",
+      "image": "corn.jpg",
+      "voice_ar": "corn_ar.mp3",
+      "voice_en": "corn_en.mp3"
+    },
+    {
+      "id": 38,
+      "word": "بَطَاطَا",
+      "translation": "Potato",
+      "category": "Fruits and Vegetables",
+      "image": "potato.jpg",
+      "voice_ar": "potato_ar.mp3",
+      "voice_en": "potato_en.mp3"
+    },
+    {
+      "id": 39,
+      "word": "سَبَانِخ",
+      "translation": "Spinach",
+      "category": "Fruits and Vegetables",
+      "image": "spinach.jpg",
+      "voice_ar": "spinach_ar.mp3",
+      "voice_en": "spinach_en.mp3"
+    },
+    {
+      "id": 40,
+      "word": "فَاصُولْيَا",
+      "translation": "Beans",
+      "category": "Fruits and Vegetables",
+      "image": "beans.jpg",
+      "voice_ar": "beans_ar.mp3",
+      "voice_en": "beans_en.mp3"
+    },
+    {
+      "id": 41,
+      "word": "أَحْمَر",
+      "translation": "Red",
+      "category": "Colors",
+      "image": "red.jpg",
+      "voice_ar": "red_ar.mp3",
+      "voice_en": "red_en.mp3"
+    },
+    {
+      "id": 42,
+      "word": "أَزْرَق",
+      "translation": "Blue",
+      "category": "Colors",
+      "image": "blue.jpg",
+      "voice_ar": "blue_ar.mp3",
+      "voice_en": "blue_en.mp3"
+    },
+    {
+      "id": 43,
+      "word": "أَصْفَر",
+      "translation": "Yellow",
+      "category": "Colors",
+      "image": "yellow.jpg",
+      "voice_ar": "yellow_ar.mp3",
+      "voice_en": "yellow_en.mp3"
+    },
+    {
+      "id": 44,
+      "word": "أَخْضَر",
+      "translation": "Green",
+      "category": "Colors",
+      "image": "green.jpg",
+      "voice_ar": "green_ar.mp3",
+      "voice_en": "green_en.mp3"
+    },
+    {
+      "id": 45,
+      "word": "بُنِّي",
+      "translation": "Brown",
+      "category": "Colors",
+      "image": "brown.jpg",
+      "voice_ar": "brown_ar.mp3",
+      "voice_en": "brown_en.mp3"
+    },
+    {
+      "id": 46,
+      "word": "أَبْيَض",
+      "translation": "White",
+      "category": "Colors",
+      "image": "white.jpg",
+      "voice_ar": "white_ar.mp3",
+      "voice_en": "white_en.mp3"
+    },
+    {
+      "id": 47,
+      "word": "أَسْوَد",
+      "translation": "Black",
+      "category": "Colors",
+      "image": "black.jpg",
+      "voice_ar": "black_ar.mp3",
+      "voice_en": "black_en.mp3"
+    },
+    {
+      "id": 48,
+      "word": "رَمَادِي",
+      "translation": "Grey",
+      "category": "Colors",
+      "image": "grey.jpg",
+      "voice_ar": "grey_ar.mp3",
+      "voice_en": "grey_en.mp3"
+    },
+    {
+      "id": 49,
+      "word": "بُنْفُسْجِي",
+      "translation": "Purple",
+      "category": "Colors",
+      "image": "purple.jpg",
+      "voice_ar": "purple_ar.mp3",
+      "voice_en": "purple_en.mp3"
+    },
+    {
+      "id": 50,
+      "word": "وَرْدِي",
+      "translation": "Pink",
+      "category": "Colors",
+      "image": "pink.jpg",
+      "voice_ar": "pink_ar.mp3",
+      "voice_en": "pink_en.mp3"
+    },
+    {
+      "id": 51,
+      "word": "ذَهَبِي",
+      "translation": "Gold",
+      "category": "Colors",
+      "image": "gold.jpg",
+      "voice_ar": "gold_ar.mp3",
+      "voice_en": "gold_en.mp3"
+    },
+    {
+      "id": 52,
+      "word": "فِضِّي",
+      "translation": "Silver",
+      "category": "Colors",
+      "image": "silver.jpg",
+      "voice_ar": "silver_ar.mp3",
+      "voice_en": "silver_en.mp3"
+    },
+    {
+      "id": 53,
+      "word": "بَاهِت",
+      "translation": "Faded",
+      "category": "Colors",
+      "image": "faded.jpg",
+      "voice_ar": "faded_ar.mp3",
+      "voice_en": "faded_en.mp3"
+    },
+    {
+      "id": 54,
+      "word": "زَاهِي",
+      "translation": "Bright",
+      "category": "Colors",
+      "image": "bright.jpg",
+      "voice_ar": "bright_ar.mp3",
+      "voice_en": "bright_en.mp3"
+    },
+    {
+      "id": 55,
+      "word": "غَامِق",
+      "translation": "Dark",
+      "category": "Colors",
+      "image": "dark.jpg",
+      "voice_ar": "dark_ar.mp3",
+      "voice_en": "dark_en.mp3"
+    },
+    {
+      "id": 56,
+      "word": "فَاتِح",
+      "translation": "Light",
+      "category": "Colors",
+      "image": "light.jpg",
+      "voice_ar": "light_ar.mp3",
+      "voice_en": "light_en.mp3"
+    },
+    {
+      "id": 57,
+      "word": "كُحْلِي",
+      "translation": "Navy",
+      "category": "Colors",
+      "image": "navy.jpg",
+      "voice_ar": "navy_ar.mp3",
+      "voice_en": "navy_en.mp3"
+    },
+    {
+      "id": 58,
+      "word": "نِيلِي",
+      "translation": "Indigo",
+      "category": "Colors",
+      "image": "indigo.jpg",
+      "voice_ar": "indigo_ar.mp3",
+      "voice_en": "indigo_en.mp3"
+    },
+    {
+      "id": 59,
+      "word": "مَائِي",
+      "translation": "Aqua",
+      "category": "Colors",
+      "image": "aqua.jpg",
+      "voice_ar": "aqua_ar.mp3",
+      "voice_en": "aqua_en.mp3"
+    },
+    {
+      "id": 60,
+      "word": "مُتَعَدِّد الأَلْوَان",
+      "translation": "Multicolour",
+      "category": "Colors",
+      "image": "multicolour.jpg",
+      "voice_ar": "multicolour_ar.mp3",
+      "voice_en": "multicolour_en.mp3"
+    },
+    {
+      "id": 61,
+      "word": "رَأْس",
+      "translation": "Head",
+      "category": "Body Parts",
+      "image": "head.jpg",
+      "voice_ar": "head_ar.mp3",
+      "voice_en": "head_en.mp3"
+    },
+    {
+      "id": 62,
+      "word": "وَجْه",
+      "translation": "Face",
+      "category": "Body Parts",
+      "image": "face.jpg",
+      "voice_ar": "face_ar.mp3",
+      "voice_en": "face_en.mp3"
+    },
+    {
+      "id": 63,
+      "word": "عَيْن",
+      "translation": "Eye",
+      "category": "Body Parts",
+      "image": "eye.jpg",
+      "voice_ar": "eye_ar.mp3",
+      "voice_en": "eye_en.mp3"
+    },
+    {
+      "id": 64,
+      "word": "أُذُن",
+      "translation": "Ear",
+      "category": "Body Parts",
+      "image": "ear.jpg",
+      "voice_ar": "ear_ar.mp3",
+      "voice_en": "ear_en.mp3"
+    },
+    {
+      "id": 65,
+      "word": "فَم",
+      "translation": "Mouth",
+      "category": "Body Parts",
+      "image": "mouth.jpg",
+      "voice_ar": "mouth_ar.mp3",
+      "voice_en": "mouth_en.mp3"
+    },
+    {
+      "id": 66,
+      "word": "أَنْف",
+      "translation": "Nose",
+      "category": "Body Parts",
+      "image": "nose.jpg",
+      "voice_ar": "nose_ar.mp3",
+      "voice_en": "nose_en.mp3"
+    },
+    {
+      "id": 67,
+      "word": "يَد",
+      "translation": "Hand",
+      "category": "Body Parts",
+      "image": "hand.jpg",
+      "voice_ar": "hand_ar.mp3",
+      "voice_en": "hand_en.mp3"
+    },
+    {
+      "id": 68,
+      "word": "ذِرَاع",
+      "translation": "Arm",
+      "category": "Body Parts",
+      "image": "arm.jpg",
+      "voice_ar": "arm_ar.mp3",
+      "voice_en": "arm_en.mp3"
+    },
+    {
+      "id": 69,
+      "word": "أَصَابِع",
+      "translation": "Fingers",
+      "category": "Body Parts",
+      "image": "fingers.jpg",
+      "voice_ar": "fingers_ar.mp3",
+      "voice_en": "fingers_en.mp3"
+    },
+    {
+      "id": 70,
+      "word": "رِجْل",
+      "translation": "Leg",
+      "category": "Body Parts",
+      "image": "leg.jpg",
+      "voice_ar": "leg_ar.mp3",
+      "voice_en": "leg_en.mp3"
+    },
+    {
+      "id": 71,
+      "word": "قَدَم",
+      "translation": "Foot",
+      "category": "Body Parts",
+      "image": "foot.jpg",
+      "voice_ar": "foot_ar.mp3",
+      "voice_en": "foot_en.mp3"
+    },
+    {
+      "id": 72,
+      "word": "ظُفْر",
+      "translation": "Nail",
+      "category": "Body Parts",
+      "image": "nail.jpg",
+      "voice_ar": "nail_ar.mp3",
+      "voice_en": "nail_en.mp3"
+    },
+    {
+      "id": 73,
+      "word": "ظَهْر",
+      "translation": "Back",
+      "category": "Body Parts",
+      "image": "back.jpg",
+      "voice_ar": "back_ar.mp3",
+      "voice_en": "back_en.mp3"
+    },
+    {
+      "id": 74,
+      "word": "بَطْن",
+      "translation": "Stomach",
+      "category": "Body Parts",
+      "image": "stomach.jpg",
+      "voice_ar": "stomach_ar.mp3",
+      "voice_en": "stomach_en.mp3"
+    },
+    {
+      "id": 75,
+      "word": "رَقَبَة",
+      "translation": "Neck",
+      "category": "Body Parts",
+      "image": "neck.jpg",
+      "voice_ar": "neck_ar.mp3",
+      "voice_en": "neck_en.mp3"
+    },
+    {
+      "id": 76,
+      "word": "كَتِف",
+      "translation": "Shoulder",
+      "category": "Body Parts",
+      "image": "shoulder.jpg",
+      "voice_ar": "shoulder_ar.mp3",
+      "voice_en": "shoulder_en.mp3"
+    },
+    {
+      "id": 77,
+      "word": "رُكْبَة",
+      "translation": "Knee",
+      "category": "Body Parts",
+      "image": "knee.jpg",
+      "voice_ar": "knee_ar.mp3",
+      "voice_en": "knee_en.mp3"
+    },
+    {
+      "id": 78,
+      "word": "قَلْب",
+      "translation": "Heart",
+      "category": "Body Parts",
+      "image": "heart.jpg",
+      "voice_ar": "heart_ar.mp3",
+      "voice_en": "heart_en.mp3"
+    },
+    {
+      "id": 79,
+      "word": "شَعْر",
+      "translation": "Hair",
+      "category": "Body Parts",
+      "image": "hair.jpg",
+      "voice_ar": "hair_ar.mp3",
+      "voice_en": "hair_en.mp3"
+    },
+    {
+      "id": 80,
+      "word": "سَاق",
+      "translation": "Shin",
+      "category": "Body Parts",
+      "image": "shin.jpg",
+      "voice_ar": "shin_ar.mp3",
+      "voice_en": "shin_en.mp3"
+    },
+    {
+      "id": 81,
+      "word": "يَأْكُل",
+      "translation": "Eat",
+      "category": "Daily Verbs",
+      "image": "eat.jpg",
+      "voice_ar": "eat_ar.mp3",
+      "voice_en": "eat_en.mp3"
+    },
+    {
+      "id": 82,
+      "word": "يَشْرَب",
+      "translation": "Drink",
+      "category": "Daily Verbs",
+      "image": "drink.jpg",
+      "voice_ar": "drink_ar.mp3",
+      "voice_en": "drink_en.mp3"
+    },
+    {
+      "id": 83,
+      "word": "يَنَام",
+      "translation": "Sleep",
+      "category": "Daily Verbs",
+      "image": "sleep.jpg",
+      "voice_ar": "sleep_ar.mp3",
+      "voice_en": "sleep_en.mp3"
+    },
+    {
+      "id": 84,
+      "word": "يَسْتَيْقِظ",
+      "translation": "Wake up",
+      "category": "Daily Verbs",
+      "image": "wake_up.jpg",
+      "voice_ar": "wake_up_ar.mp3",
+      "voice_en": "wake_up_en.mp3"
+    },
+    {
+      "id": 85,
+      "word": "يَمْشِي",
+      "translation": "Walk",
+      "category": "Daily Verbs",
+      "image": "walk.jpg",
+      "voice_ar": "walk_ar.mp3",
+      "voice_en": "walk_en.mp3"
+    },
+    {
+      "id": 86,
+      "word": "يَجْلِس",
+      "translation": "Sit",
+      "category": "Daily Verbs",
+      "image": "sit.jpg",
+      "voice_ar": "sit_ar.mp3",
+      "voice_en": "sit_en.mp3"
+    },
+    {
+      "id": 87,
+      "word": "يَقُوم",
+      "translation": "Stand",
+      "category": "Daily Verbs",
+      "image": "stand.jpg",
+      "voice_ar": "stand_ar.mp3",
+      "voice_en": "stand_en.mp3"
+    },
+    {
+      "id": 88,
+      "word": "يَذْهَب",
+      "translation": "Go",
+      "category": "Daily Verbs",
+      "image": "go.jpg",
+      "voice_ar": "go_ar.mp3",
+      "voice_en": "go_en.mp3"
+    },
+    {
+      "id": 89,
+      "word": "يَرْجِع",
+      "translation": "Return",
+      "category": "Daily Verbs",
+      "image": "return.jpg",
+      "voice_ar": "return_ar.mp3",
+      "voice_en": "return_en.mp3"
+    },
+    {
+      "id": 90,
+      "word": "يَكْتُب",
+      "translation": "Write",
+      "category": "Daily Verbs",
+      "image": "write.jpg",
+      "voice_ar": "write_ar.mp3",
+      "voice_en": "write_en.mp3"
+    },
+    {
+      "id": 91,
+      "word": "يَقْرَأ",
+      "translation": "Read",
+      "category": "Daily Verbs",
+      "image": "read.jpg",
+      "voice_ar": "read_ar.mp3",
+      "voice_en": "read_en.mp3"
+    },
+    {
+      "id": 92,
+      "word": "يَسْمَع",
+      "translation": "Hear",
+      "category": "Daily Verbs",
+      "image": "hear.jpg",
+      "voice_ar": "hear_ar.mp3",
+      "voice_en": "hear_en.mp3"
+    },
+    {
+      "id": 93,
+      "word": "يَرَى",
+      "translation": "See",
+      "category": "Daily Verbs",
+      "image": "see.jpg",
+      "voice_ar": "see_ar.mp3",
+      "voice_en": "see_en.mp3"
+    },
+    {
+      "id": 94,
+      "word": "يَفْتَح",
+      "translation": "Open",
+      "category": "Daily Verbs",
+      "image": "open.jpg",
+      "voice_ar": "open_ar.mp3",
+      "voice_en": "open_en.mp3"
+    },
+    {
+      "id": 95,
+      "word": "يُغْلِق",
+      "translation": "Close",
+      "category": "Daily Verbs",
+      "image": "close.jpg",
+      "voice_ar": "close_ar.mp3",
+      "voice_en": "close_en.mp3"
+    },
+    {
+      "id": 96,
+      "word": "يَغْسِل",
+      "translation": "Wash",
+      "category": "Daily Verbs",
+      "image": "wash.jpg",
+      "voice_ar": "wash_ar.mp3",
+      "voice_en": "wash_en.mp3"
+    },
+    {
+      "id": 97,
+      "word": "يَلْعَب",
+      "translation": "Play",
+      "category": "Daily Verbs",
+      "image": "play.jpg",
+      "voice_ar": "play_ar.mp3",
+      "voice_en": "play_en.mp3"
+    },
+    {
+      "id": 98,
+      "word": "يَتَكَلَّم",
+      "translation": "Speak",
+      "category": "Daily Verbs",
+      "image": "speak.jpg",
+      "voice_ar": "speak_ar.mp3",
+      "voice_en": "speak_en.mp3"
+    },
+    {
+      "id": 99,
+      "word": "يَسْأَل",
+      "translation": "Ask",
+      "category": "Daily Verbs",
+      "image": "ask.jpg",
+      "voice_ar": "ask_ar.mp3",
+      "voice_en": "ask_en.mp3"
+    },
+    {
+      "id": 100,
+      "word": "يُجِيب",
+      "translation": "Answer",
+      "category": "Daily Verbs",
+      "image": "answer.jpg",
+      "voice_ar": "answer_ar.mp3",
+      "voice_en": "answer_en.mp3"
+    },
+    {
+      "id": 101,
+      "word": "قَلَم",
+      "translation": "Pen",
+      "category": "School Supplies",
+      "image": "pen.jpg",
+      "voice_ar": "pen_ar.mp3",
+      "voice_en": "pen_en.mp3"
+    },
+    {
+      "id": 102,
+      "word": "قَلَم رَصَاص",
+      "translation": "Pencil",
+      "category": "School Supplies",
+      "image": "pencil.jpg",
+      "voice_ar": "pencil_ar.mp3",
+      "voice_en": "pencil_en.mp3"
+    },
+    {
+      "id": 103,
+      "word": "كِتَاب",
+      "translation": "Book",
+      "category": "School Supplies",
+      "image": "book.jpg",
+      "voice_ar": "book_ar.mp3",
+      "voice_en": "book_en.mp3"
+    },
+    {
+      "id": 104,
+      "word": "دَفْتَر",
+      "translation": "Notebook",
+      "category": "School Supplies",
+      "image": "notebook.jpg",
+      "voice_ar": "notebook_ar.mp3",
+      "voice_en": "notebook_en.mp3"
+    },
+    {
+      "id": 105,
+      "word": "مِمْحَاة",
+      "translation": "Eraser",
+      "category": "School Supplies",
+      "image": "eraser.jpg",
+      "voice_ar": "eraser_ar.mp3",
+      "voice_en": "eraser_en.mp3"
+    },
+    {
+      "id": 106,
+      "word": "مِسْطَرَة",
+      "translation": "Ruler",
+      "category": "School Supplies",
+      "image": "ruler.jpg",
+      "voice_ar": "ruler_ar.mp3",
+      "voice_en": "ruler_en.mp3"
+    },
+    {
+      "id": 107,
+      "word": "مِبْرَاة",
+      "translation": "Sharpener",
+      "category": "School Supplies",
+      "image": "sharpener.jpg",
+      "voice_ar": "sharpener_ar.mp3",
+      "voice_en": "sharpener_en.mp3"
+    },
+    {
+      "id": 108,
+      "word": "مَقْعَد",
+      "translation": "Seat",
+      "category": "School Supplies",
+      "image": "seat.jpg",
+      "voice_ar": "seat_ar.mp3",
+      "voice_en": "seat_en.mp3"
+    },
+    {
+      "id": 109,
+      "word": "طَاوِلَة",
+      "translation": "Desk",
+      "category": "School Supplies",
+      "image": "desk.jpg",
+      "voice_ar": "desk_ar.mp3",
+      "voice_en": "desk_en.mp3"
+    },
+    {
+      "id": 110,
+      "word": "سَبُّورَة",
+      "translation": "Board",
+      "category": "School Supplies",
+      "image": "board.jpg",
+      "voice_ar": "board_ar.mp3",
+      "voice_en": "board_en.mp3"
+    },
+    {
+      "id": 111,
+      "word": "حَقِيبَة",
+      "translation": "Bag",
+      "category": "School Supplies",
+      "image": "bag.jpg",
+      "voice_ar": "bag_ar.mp3",
+      "voice_en": "bag_en.mp3"
+    },
+    {
+      "id": 112,
+      "word": "كُرَّاسَة",
+      "translation": "Exercise Book",
+      "category": "School Supplies",
+      "image": "exercise_book.jpg",
+      "voice_ar": "exercise_book_ar.mp3",
+      "voice_en": "exercise_book_en.mp3"
+    },
+    {
+      "id": 113,
+      "word": "قَصّ",
+      "translation": "Scissors",
+      "category": "School Supplies",
+      "image": "scissors.jpg",
+      "voice_ar": "scissors_ar.mp3",
+      "voice_en": "scissors_en.mp3"
+    },
+    {
+      "id": 114,
+      "word": "غِرَاء",
+      "translation": "Glue",
+      "category": "School Supplies",
+      "image": "glue.jpg",
+      "voice_ar": "glue_ar.mp3",
+      "voice_en": "glue_en.mp3"
+    },
+    {
+      "id": 115,
+      "word": "لَوْحَة",
+      "translation": "Chart",
+      "category": "School Supplies",
+      "image": "chart.jpg",
+      "voice_ar": "chart_ar.mp3",
+      "voice_en": "chart_en.mp3"
+    },
+    {
+      "id": 116,
+      "word": "خَرِيطَة",
+      "translation": "Map",
+      "category": "School Supplies",
+      "image": "map.jpg",
+      "voice_ar": "map_ar.mp3",
+      "voice_en": "map_en.mp3"
+    },
+    {
+      "id": 117,
+      "word": "حَاسُوب",
+      "translation": "Computer",
+      "category": "School Supplies",
+      "image": "computer.jpg",
+      "voice_ar": "computer_ar.mp3",
+      "voice_en": "computer_en.mp3"
+    },
+    {
+      "id": 118,
+      "word": "سَاعَة",
+      "translation": "Clock",
+      "category": "School Supplies",
+      "image": "clock.jpg",
+      "voice_ar": "clock_ar.mp3",
+      "voice_en": "clock_en.mp3"
+    },
+    {
+      "id": 119,
+      "word": "كُرَة",
+      "translation": "Ball",
+      "category": "School Supplies",
+      "image": "ball.jpg",
+      "voice_ar": "ball_ar.mp3",
+      "voice_en": "ball_en.mp3"
+    },
+    {
+      "id": 120,
+      "word": "مُعَلِّم",
+      "translation": "Teacher",
+      "category": "School Supplies",
+      "image": "teacher.jpg",
+      "voice_ar": "teacher_ar.mp3",
+      "voice_en": "teacher_en.mp3"
+    },
+    {
+      "id": 121,
+      "word": "سَعِيد",
+      "translation": "Happy",
+      "category": "Emotions",
+      "image": "happy.jpg",
+      "voice_ar": "happy_ar.mp3",
+      "voice_en": "happy_en.mp3"
+    },
+    {
+      "id": 122,
+      "word": "حَزِين",
+      "translation": "Sad",
+      "category": "Emotions",
+      "image": "sad.jpg",
+      "voice_ar": "sad_ar.mp3",
+      "voice_en": "sad_en.mp3"
+    },
+    {
+      "id": 123,
+      "word": "غَاضِب",
+      "translation": "Angry",
+      "category": "Emotions",
+      "image": "angry.jpg",
+      "voice_ar": "angry_ar.mp3",
+      "voice_en": "angry_en.mp3"
+    },
+    {
+      "id": 124,
+      "word": "مُتَوَتِّر",
+      "translation": "Nervous",
+      "category": "Emotions",
+      "image": "nervous.jpg",
+      "voice_ar": "nervous_ar.mp3",
+      "voice_en": "nervous_en.mp3"
+    },
+    {
+      "id": 125,
+      "word": "مُتَعَب",
+      "translation": "Tired",
+      "category": "Emotions",
+      "image": "tired.jpg",
+      "voice_ar": "tired_ar.mp3",
+      "voice_en": "tired_en.mp3"
+    },
+    {
+      "id": 126,
+      "word": "مَرِيض",
+      "translation": "Sick",
+      "category": "Emotions",
+      "image": "sick.jpg",
+      "voice_ar": "sick_ar.mp3",
+      "voice_en": "sick_en.mp3"
+    },
+    {
+      "id": 127,
+      "word": "مُبْتَهِج",
+      "translation": "Joyful",
+      "category": "Emotions",
+      "image": "joyful.jpg",
+      "voice_ar": "joyful_ar.mp3",
+      "voice_en": "joyful_en.mp3"
+    },
+    {
+      "id": 128,
+      "word": "مُحْبِط",
+      "translation": "Frustrated",
+      "category": "Emotions",
+      "image": "frustrated.jpg",
+      "voice_ar": "frustrated_ar.mp3",
+      "voice_en": "frustrated_en.mp3"
+    },
+    {
+      "id": 129,
+      "word": "مُسْتَرْخٍ",
+      "translation": "Relaxed",
+      "category": "Emotions",
+      "image": "relaxed.jpg",
+      "voice_ar": "relaxed_ar.mp3",
+      "voice_en": "relaxed_en.mp3"
+    },
+    {
+      "id": 130,
+      "word": "مُنْدَهِش",
+      "translation": "Surprised",
+      "category": "Emotions",
+      "image": "surprised.jpg",
+      "voice_ar": "surprised_ar.mp3",
+      "voice_en": "surprised_en.mp3"
+    },
+    {
+      "id": 131,
+      "word": "مُشَوَّش",
+      "translation": "Confused",
+      "category": "Emotions",
+      "image": "confused.jpg",
+      "voice_ar": "confused_ar.mp3",
+      "voice_en": "confused_en.mp3"
+    },
+    {
+      "id": 132,
+      "word": "مُشْتَاق",
+      "translation": "Longing",
+      "category": "Emotions",
+      "image": "longing.jpg",
+      "voice_ar": "longing_ar.mp3",
+      "voice_en": "longing_en.mp3"
+    },
+    {
+      "id": 133,
+      "word": "مُرْتَاح",
+      "translation": "Comfortable",
+      "category": "Emotions",
+      "image": "comfortable.jpg",
+      "voice_ar": "comfortable_ar.mp3",
+      "voice_en": "comfortable_en.mp3"
+    },
+    {
+      "id": 134,
+      "word": "مُبْتَسِم",
+      "translation": "Smiling",
+      "category": "Emotions",
+      "image": "smiling.jpg",
+      "voice_ar": "smiling_ar.mp3",
+      "voice_en": "smiling_en.mp3"
+    },
+    {
+      "id": 135,
+      "word": "خَائِف",
+      "translation": "Afraid",
+      "category": "Emotions",
+      "image": "afraid.jpg",
+      "voice_ar": "afraid_ar.mp3",
+      "voice_en": "afraid_en.mp3"
+    },
+    {
+      "id": 136,
+      "word": "قَلِق",
+      "translation": "Worried",
+      "category": "Emotions",
+      "image": "worried.jpg",
+      "voice_ar": "worried_ar.mp3",
+      "voice_en": "worried_en.mp3"
+    },
+    {
+      "id": 137,
+      "word": "مُتَفَائِل",
+      "translation": "Optimistic",
+      "category": "Emotions",
+      "image": "optimistic.jpg",
+      "voice_ar": "optimistic_ar.mp3",
+      "voice_en": "optimistic_en.mp3"
+    },
+    {
+      "id": 138,
+      "word": "مُتَشَائِم",
+      "translation": "Pessimistic",
+      "category": "Emotions",
+      "image": "pessimistic.jpg",
+      "voice_ar": "pessimistic_ar.mp3",
+      "voice_en": "pessimistic_en.mp3"
+    },
+    {
+      "id": 139,
+      "word": "مُحِبّ",
+      "translation": "Loving",
+      "category": "Emotions",
+      "image": "loving.jpg",
+      "voice_ar": "loving_ar.mp3",
+      "voice_en": "loving_en.mp3"
+    },
+    {
+      "id": 140,
+      "word": "مَسْرُور",
+      "translation": "Delighted",
+      "category": "Emotions",
+      "image": "delighted.jpg",
+      "voice_ar": "delighted_ar.mp3",
+      "voice_en": "delighted_en.mp3"
+    },
+    {
+      "id": 141,
+      "word": "مَنْزِل",
+      "translation": "Home",
+      "category": "Places",
+      "image": "home.jpg",
+      "voice_ar": "home_ar.mp3",
+      "voice_en": "home_en.mp3"
+    },
+    {
+      "id": 142,
+      "word": "مَدْرَسَة",
+      "translation": "School",
+      "category": "Places",
+      "image": "school.jpg",
+      "voice_ar": "school_ar.mp3",
+      "voice_en": "school_en.mp3"
+    },
+    {
+      "id": 143,
+      "word": "مَسْجِد",
+      "translation": "Mosque",
+      "category": "Places",
+      "image": "mosque.jpg",
+      "voice_ar": "mosque_ar.mp3",
+      "voice_en": "mosque_en.mp3"
+    },
+    {
+      "id": 144,
+      "word": "مُسْتَشْفَى",
+      "translation": "Hospital",
+      "category": "Places",
+      "image": "hospital.jpg",
+      "voice_ar": "hospital_ar.mp3",
+      "voice_en": "hospital_en.mp3"
+    },
+    {
+      "id": 145,
+      "word": "مَكْتَب",
+      "translation": "Office",
+      "category": "Places",
+      "image": "office.jpg",
+      "voice_ar": "office_ar.mp3",
+      "voice_en": "office_en.mp3"
+    },
+    {
+      "id": 146,
+      "word": "مَكْتَبَة",
+      "translation": "Library",
+      "category": "Places",
+      "image": "library.jpg",
+      "voice_ar": "library_ar.mp3",
+      "voice_en": "library_en.mp3"
+    },
+    {
+      "id": 147,
+      "word": "مَطَار",
+      "translation": "Airport",
+      "category": "Places",
+      "image": "airport.jpg",
+      "voice_ar": "airport_ar.mp3",
+      "voice_en": "airport_en.mp3"
+    },
+    {
+      "id": 148,
+      "word": "مَتْجَر",
+      "translation": "Shop",
+      "category": "Places",
+      "image": "shop.jpg",
+      "voice_ar": "shop_ar.mp3",
+      "voice_en": "shop_en.mp3"
+    },
+    {
+      "id": 149,
+      "word": "سُوق",
+      "translation": "Market",
+      "category": "Places",
+      "image": "market.jpg",
+      "voice_ar": "market_ar.mp3",
+      "voice_en": "market_en.mp3"
+    },
+    {
+      "id": 150,
+      "word": "حَدِيقَة",
+      "translation": "Park",
+      "category": "Places",
+      "image": "park.jpg",
+      "voice_ar": "park_ar.mp3",
+      "voice_en": "park_en.mp3"
+    },
+    {
+      "id": 151,
+      "word": "بَيْت",
+      "translation": "House",
+      "category": "Places",
+      "image": "house.jpg",
+      "voice_ar": "house_ar.mp3",
+      "voice_en": "house_en.mp3"
+    },
+    {
+      "id": 152,
+      "word": "مَطْعَم",
+      "translation": "Restaurant",
+      "category": "Places",
+      "image": "restaurant.jpg",
+      "voice_ar": "restaurant_ar.mp3",
+      "voice_en": "restaurant_en.mp3"
+    },
+    {
+      "id": 153,
+      "word": "فُنْدُق",
+      "translation": "Hotel",
+      "category": "Places",
+      "image": "hotel.jpg",
+      "voice_ar": "hotel_ar.mp3",
+      "voice_en": "hotel_en.mp3"
+    },
+    {
+      "id": 154,
+      "word": "مَقْهَى",
+      "translation": "Cafe",
+      "category": "Places",
+      "image": "cafe.jpg",
+      "voice_ar": "cafe_ar.mp3",
+      "voice_en": "cafe_en.mp3"
+    },
+    {
+      "id": 155,
+      "word": "مَخْبَز",
+      "translation": "Bakery",
+      "category": "Places",
+      "image": "bakery.jpg",
+      "voice_ar": "bakery_ar.mp3",
+      "voice_en": "bakery_en.mp3"
+    },
+    {
+      "id": 156,
+      "word": "سِينِمَا",
+      "translation": "Cinema",
+      "category": "Places",
+      "image": "cinema.jpg",
+      "voice_ar": "cinema_ar.mp3",
+      "voice_en": "cinema_en.mp3"
+    },
+    {
+      "id": 157,
+      "word": "مَسْرَح",
+      "translation": "Theatre",
+      "category": "Places",
+      "image": "theatre.jpg",
+      "voice_ar": "theatre_ar.mp3",
+      "voice_en": "theatre_en.mp3"
+    },
+    {
+      "id": 158,
+      "word": "صَيْدَلِيَّة",
+      "translation": "Pharmacy",
+      "category": "Places",
+      "image": "pharmacy.jpg",
+      "voice_ar": "pharmacy_ar.mp3",
+      "voice_en": "pharmacy_en.mp3"
+    },
+    {
+      "id": 159,
+      "word": "كَنِيسَة",
+      "translation": "Church",
+      "category": "Places",
+      "image": "church.jpg",
+      "voice_ar": "church_ar.mp3",
+      "voice_en": "church_en.mp3"
+    },
+    {
+      "id": 160,
+      "word": "شَاطِئ",
+      "translation": "Beach",
+      "category": "Places",
+      "image": "beach.jpg",
+      "voice_ar": "beach_ar.mp3",
+      "voice_en": "beach_en.mp3"
+    },
+    {
+      "id": 161,
+      "word": "مُعَلِّم",
+      "translation": "Teacher",
+      "category": "Professions",
+      "image": "teacher.jpg",
+      "voice_ar": "teacher_ar.mp3",
+      "voice_en": "teacher_en.mp3"
+    },
+    {
+      "id": 162,
+      "word": "طَبِيب",
+      "translation": "Doctor",
+      "category": "Professions",
+      "image": "doctor.jpg",
+      "voice_ar": "doctor_ar.mp3",
+      "voice_en": "doctor_en.mp3"
+    },
+    {
+      "id": 163,
+      "word": "مُهَنْدِس",
+      "translation": "Engineer",
+      "category": "Professions",
+      "image": "engineer.jpg",
+      "voice_ar": "engineer_ar.mp3",
+      "voice_en": "engineer_en.mp3"
+    },
+    {
+      "id": 164,
+      "word": "مُحَامٍ",
+      "translation": "Lawyer",
+      "category": "Professions",
+      "image": "lawyer.jpg",
+      "voice_ar": "lawyer_ar.mp3",
+      "voice_en": "lawyer_en.mp3"
+    },
+    {
+      "id": 165,
+      "word": "مُمَرِّض",
+      "translation": "Nurse",
+      "category": "Professions",
+      "image": "nurse.jpg",
+      "voice_ar": "nurse_ar.mp3",
+      "voice_en": "nurse_en.mp3"
+    },
+    {
+      "id": 166,
+      "word": "شُرْطِي",
+      "translation": "Policeman",
+      "category": "Professions",
+      "image": "policeman.jpg",
+      "voice_ar": "policeman_ar.mp3",
+      "voice_en": "policeman_en.mp3"
+    },
+    {
+      "id": 167,
+      "word": "رَجُل إِطْفَاء",
+      "translation": "Firefighter",
+      "category": "Professions",
+      "image": "firefighter.jpg",
+      "voice_ar": "firefighter_ar.mp3",
+      "voice_en": "firefighter_en.mp3"
+    },
+    {
+      "id": 168,
+      "word": "طَيَّار",
+      "translation": "Pilot",
+      "category": "Professions",
+      "image": "pilot.jpg",
+      "voice_ar": "pilot_ar.mp3",
+      "voice_en": "pilot_en.mp3"
+    },
+    {
+      "id": 169,
+      "word": "سَائِق",
+      "translation": "Driver",
+      "category": "Professions",
+      "image": "driver.jpg",
+      "voice_ar": "driver_ar.mp3",
+      "voice_en": "driver_en.mp3"
+    },
+    {
+      "id": 170,
+      "word": "مُدِير",
+      "translation": "Manager",
+      "category": "Professions",
+      "image": "manager.jpg",
+      "voice_ar": "manager_ar.mp3",
+      "voice_en": "manager_en.mp3"
+    },
+    {
+      "id": 171,
+      "word": "بَائِع",
+      "translation": "Seller",
+      "category": "Professions",
+      "image": "seller.jpg",
+      "voice_ar": "seller_ar.mp3",
+      "voice_en": "seller_en.mp3"
+    },
+    {
+      "id": 172,
+      "word": "مُصَوِّر",
+      "translation": "Photographer",
+      "category": "Professions",
+      "image": "photographer.jpg",
+      "voice_ar": "photographer_ar.mp3",
+      "voice_en": "photographer_en.mp3"
+    },
+    {
+      "id": 173,
+      "word": "طَبَّاخ",
+      "translation": "Chef",
+      "category": "Professions",
+      "image": "chef.jpg",
+      "voice_ar": "chef_ar.mp3",
+      "voice_en": "chef_en.mp3"
+    },
+    {
+      "id": 174,
+      "word": "فَلَّاح",
+      "translation": "Farmer",
+      "category": "Professions",
+      "image": "farmer.jpg",
+      "voice_ar": "farmer_ar.mp3",
+      "voice_en": "farmer_en.mp3"
+    },
+    {
+      "id": 175,
+      "word": "مِيكَانِيكِي",
+      "translation": "Mechanic",
+      "category": "Professions",
+      "image": "mechanic.jpg",
+      "voice_ar": "mechanic_ar.mp3",
+      "voice_en": "mechanic_en.mp3"
+    },
+    {
+      "id": 176,
+      "word": "مُحَاسِب",
+      "translation": "Accountant",
+      "category": "Professions",
+      "image": "accountant.jpg",
+      "voice_ar": "accountant_ar.mp3",
+      "voice_en": "accountant_en.mp3"
+    },
+    {
+      "id": 177,
+      "word": "فَنَّان",
+      "translation": "Artist",
+      "category": "Professions",
+      "image": "artist.jpg",
+      "voice_ar": "artist_ar.mp3",
+      "voice_en": "artist_en.mp3"
+    },
+    {
+      "id": 178,
+      "word": "مُوَظَّف",
+      "translation": "Clerk",
+      "category": "Professions",
+      "image": "clerk.jpg",
+      "voice_ar": "clerk_ar.mp3",
+      "voice_en": "clerk_en.mp3"
+    },
+    {
+      "id": 179,
+      "word": "جُنْدِي",
+      "translation": "Soldier",
+      "category": "Professions",
+      "image": "soldier.jpg",
+      "voice_ar": "soldier_ar.mp3",
+      "voice_en": "soldier_en.mp3"
+    },
+    {
+      "id": 180,
+      "word": "مُبَرْمِج",
+      "translation": "Programmer",
+      "category": "Professions",
+      "image": "programmer.jpg",
+      "voice_ar": "programmer_ar.mp3",
+      "voice_en": "programmer_en.mp3"
+    },
+    {
+      "id": 181,
+      "word": "سَيَّارَة",
+      "translation": "Car",
+      "category": "Transportation",
+      "image": "car.jpg",
+      "voice_ar": "car_ar.mp3",
+      "voice_en": "car_en.mp3"
+    },
+    {
+      "id": 182,
+      "word": "حَافِلَة",
+      "translation": "Bus",
+      "category": "Transportation",
+      "image": "bus.jpg",
+      "voice_ar": "bus_ar.mp3",
+      "voice_en": "bus_en.mp3"
+    },
+    {
+      "id": 183,
+      "word": "دَرَّاجَة",
+      "translation": "Bicycle",
+      "category": "Transportation",
+      "image": "bicycle.jpg",
+      "voice_ar": "bicycle_ar.mp3",
+      "voice_en": "bicycle_en.mp3"
+    },
+    {
+      "id": 184,
+      "word": "دَرَّاجَة نَارِيَّة",
+      "translation": "Motorcycle",
+      "category": "Transportation",
+      "image": "motorcycle.jpg",
+      "voice_ar": "motorcycle_ar.mp3",
+      "voice_en": "motorcycle_en.mp3"
+    },
+    {
+      "id": 185,
+      "word": "قِطَار",
+      "translation": "Train",
+      "category": "Transportation",
+      "image": "train.jpg",
+      "voice_ar": "train_ar.mp3",
+      "voice_en": "train_en.mp3"
+    },
+    {
+      "id": 186,
+      "word": "طَائِرَة",
+      "translation": "Airplane",
+      "category": "Transportation",
+      "image": "airplane.jpg",
+      "voice_ar": "airplane_ar.mp3",
+      "voice_en": "airplane_en.mp3"
+    },
+    {
+      "id": 187,
+      "word": "سَفِينَة",
+      "translation": "Ship",
+      "category": "Transportation",
+      "image": "ship.jpg",
+      "voice_ar": "ship_ar.mp3",
+      "voice_en": "ship_en.mp3"
+    },
+    {
+      "id": 188,
+      "word": "قَارِب",
+      "translation": "Boat",
+      "category": "Transportation",
+      "image": "boat.jpg",
+      "voice_ar": "boat_ar.mp3",
+      "voice_en": "boat_en.mp3"
+    },
+    {
+      "id": 189,
+      "word": "تَاكْسِي",
+      "translation": "Taxi",
+      "category": "Transportation",
+      "image": "taxi.jpg",
+      "voice_ar": "taxi_ar.mp3",
+      "voice_en": "taxi_en.mp3"
+    },
+    {
+      "id": 190,
+      "word": "مِتْرُو",
+      "translation": "Subway",
+      "category": "Transportation",
+      "image": "subway.jpg",
+      "voice_ar": "subway_ar.mp3",
+      "voice_en": "subway_en.mp3"
+    },
+    {
+      "id": 191,
+      "word": "حِنْطَة",
+      "translation": "Cart",
+      "category": "Transportation",
+      "image": "cart.jpg",
+      "voice_ar": "cart_ar.mp3",
+      "voice_en": "cart_en.mp3"
+    },
+    {
+      "id": 192,
+      "word": "مَمَرّ",
+      "translation": "Walkway",
+      "category": "Transportation",
+      "image": "walkway.jpg",
+      "voice_ar": "walkway_ar.mp3",
+      "voice_en": "walkway_en.mp3"
+    },
+    {
+      "id": 193,
+      "word": "جِسْر",
+      "translation": "Bridge",
+      "category": "Transportation",
+      "image": "bridge.jpg",
+      "voice_ar": "bridge_ar.mp3",
+      "voice_en": "bridge_en.mp3"
+    },
+    {
+      "id": 194,
+      "word": "مَوْقِف",
+      "translation": "Station",
+      "category": "Transportation",
+      "image": "station.jpg",
+      "voice_ar": "station_ar.mp3",
+      "voice_en": "station_en.mp3"
+    },
+    {
+      "id": 195,
+      "word": "رَصِيف",
+      "translation": "Sidewalk",
+      "category": "Transportation",
+      "image": "sidewalk.jpg",
+      "voice_ar": "sidewalk_ar.mp3",
+      "voice_en": "sidewalk_en.mp3"
+    },
+    {
+      "id": 196,
+      "word": "إِشَارَةُ مُرُور",
+      "translation": "Traffic Light",
+      "category": "Transportation",
+      "image": "traffic_light.jpg",
+      "voice_ar": "traffic_light_ar.mp3",
+      "voice_en": "traffic_light_en.mp3"
+    },
+    {
+      "id": 197,
+      "word": "خَطّ السِّير",
+      "translation": "Route",
+      "category": "Transportation",
+      "image": "route.jpg",
+      "voice_ar": "route_ar.mp3",
+      "voice_en": "route_en.mp3"
+    },
+    {
+      "id": 198,
+      "word": "زَحْمَة",
+      "translation": "Traffic",
+      "category": "Transportation",
+      "image": "traffic.jpg",
+      "voice_ar": "traffic_ar.mp3",
+      "voice_en": "traffic_en.mp3"
+    },
+    {
+      "id": 199,
+      "word": "مِنْطَاد",
+      "translation": "Hot Air Balloon",
+      "category": "Transportation",
+      "image": "hot_air_balloon.jpg",
+      "voice_ar": "hot_air_balloon_ar.mp3",
+      "voice_en": "hot_air_balloon_en.mp3"
+    },
+    {
+      "id": 200,
+      "word": "سَيَّارَة أُجْرَة",
+      "translation": "Cab",
+      "category": "Transportation",
+      "image": "cab.jpg",
+      "voice_ar": "cab_ar.mp3",
+      "voice_en": "cab_en.mp3"
+    },
+    {
+      "id": 201,
+      "word": "مُمْطِر",
+      "translation": "Rainy",
+      "category": "Weather",
+      "image": "rainy.jpg",
+      "voice_ar": "rainy_ar.mp3",
+      "voice_en": "rainy_en.mp3"
+    },
+    {
+      "id": 202,
+      "word": "مُشْمِس",
+      "translation": "Sunny",
+      "category": "Weather",
+      "image": "sunny.jpg",
+      "voice_ar": "sunny_ar.mp3",
+      "voice_en": "sunny_en.mp3"
+    },
+    {
+      "id": 203,
+      "word": "غَائِم",
+      "translation": "Cloudy",
+      "category": "Weather",
+      "image": "cloudy.jpg",
+      "voice_ar": "cloudy_ar.mp3",
+      "voice_en": "cloudy_en.mp3"
+    },
+    {
+      "id": 204,
+      "word": "عَاصِف",
+      "translation": "Windy",
+      "category": "Weather",
+      "image": "windy.jpg",
+      "voice_ar": "windy_ar.mp3",
+      "voice_en": "windy_en.mp3"
+    },
+    {
+      "id": 205,
+      "word": "ثَلْجِي",
+      "translation": "Snowy",
+      "category": "Weather",
+      "image": "snowy.jpg",
+      "voice_ar": "snowy_ar.mp3",
+      "voice_en": "snowy_en.mp3"
+    },
+    {
+      "id": 206,
+      "word": "بَارِد",
+      "translation": "Cold",
+      "category": "Weather",
+      "image": "cold.jpg",
+      "voice_ar": "cold_ar.mp3",
+      "voice_en": "cold_en.mp3"
+    },
+    {
+      "id": 207,
+      "word": "حَارّ",
+      "translation": "Hot",
+      "category": "Weather",
+      "image": "hot.jpg",
+      "voice_ar": "hot_ar.mp3",
+      "voice_en": "hot_en.mp3"
+    },
+    {
+      "id": 208,
+      "word": "رَطْب",
+      "translation": "Humid",
+      "category": "Weather",
+      "image": "humid.jpg",
+      "voice_ar": "humid_ar.mp3",
+      "voice_en": "humid_en.mp3"
+    },
+    {
+      "id": 209,
+      "word": "جَافّ",
+      "translation": "Dry",
+      "category": "Weather",
+      "image": "dry.jpg",
+      "voice_ar": "dry_ar.mp3",
+      "voice_en": "dry_en.mp3"
+    },
+    {
+      "id": 210,
+      "word": "عَاصِف جِدًّا",
+      "translation": "Stormy",
+      "category": "Weather",
+      "image": "stormy.jpg",
+      "voice_ar": "stormy_ar.mp3",
+      "voice_en": "stormy_en.mp3"
+    },
+    {
+      "id": 211,
+      "word": "ضَبَابِي",
+      "translation": "Foggy",
+      "category": "Weather",
+      "image": "foggy.jpg",
+      "voice_ar": "foggy_ar.mp3",
+      "voice_en": "foggy_en.mp3"
+    },
+    {
+      "id": 212,
+      "word": "رَعْد",
+      "translation": "Thunder",
+      "category": "Weather",
+      "image": "thunder.jpg",
+      "voice_ar": "thunder_ar.mp3",
+      "voice_en": "thunder_en.mp3"
+    },
+    {
+      "id": 213,
+      "word": "بَرْق",
+      "translation": "Lightning",
+      "category": "Weather",
+      "image": "lightning.jpg",
+      "voice_ar": "lightning_ar.mp3",
+      "voice_en": "lightning_en.mp3"
+    },
+    {
+      "id": 214,
+      "word": "هُطُول",
+      "translation": "Precipitation",
+      "category": "Weather",
+      "image": "precipitation.jpg",
+      "voice_ar": "precipitation_ar.mp3",
+      "voice_en": "precipitation_en.mp3"
+    },
+    {
+      "id": 215,
+      "word": "صَقِيع",
+      "translation": "Frost",
+      "category": "Weather",
+      "image": "frost.jpg",
+      "voice_ar": "frost_ar.mp3",
+      "voice_en": "frost_en.mp3"
+    },
+    {
+      "id": 216,
+      "word": "نَسِيم",
+      "translation": "Breeze",
+      "category": "Weather",
+      "image": "breeze.jpg",
+      "voice_ar": "breeze_ar.mp3",
+      "voice_en": "breeze_en.mp3"
+    },
+    {
+      "id": 217,
+      "word": "إِعْصَار",
+      "translation": "Tornado",
+      "category": "Weather",
+      "image": "tornado.jpg",
+      "voice_ar": "tornado_ar.mp3",
+      "voice_en": "tornado_en.mp3"
+    },
+    {
+      "id": 218,
+      "word": "مُعْتَدِل",
+      "translation": "Mild",
+      "category": "Weather",
+      "image": "mild.jpg",
+      "voice_ar": "mild_ar.mp3",
+      "voice_en": "mild_en.mp3"
+    },
+    {
+      "id": 219,
+      "word": "جَوّ",
+      "translation": "Weather",
+      "category": "Weather",
+      "image": "weather.jpg",
+      "voice_ar": "weather_ar.mp3",
+      "voice_en": "weather_en.mp3"
+    },
+    {
+      "id": 220,
+      "word": "مُنْخَفِض جَوِّي",
+      "translation": "Low Pressure",
+      "category": "Weather",
+      "image": "low_pressure.jpg",
+      "voice_ar": "low_pressure_ar.mp3",
+      "voice_en": "low_pressure_en.mp3"
+    },
+    {
+      "id": 221,
+      "word": "دَائِرَة",
+      "translation": "Circle",
+      "category": "Shapes",
+      "image": "circle.jpg",
+      "voice_ar": "circle_ar.mp3",
+      "voice_en": "circle_en.mp3"
+    },
+    {
+      "id": 222,
+      "word": "مُرَبَّع",
+      "translation": "Square",
+      "category": "Shapes",
+      "image": "square.jpg",
+      "voice_ar": "square_ar.mp3",
+      "voice_en": "square_en.mp3"
+    },
+    {
+      "id": 223,
+      "word": "مُثَلَّث",
+      "translation": "Triangle",
+      "category": "Shapes",
+      "image": "triangle.jpg",
+      "voice_ar": "triangle_ar.mp3",
+      "voice_en": "triangle_en.mp3"
+    },
+    {
+      "id": 224,
+      "word": "مُسْتَطِيل",
+      "translation": "Rectangle",
+      "category": "Shapes",
+      "image": "rectangle.jpg",
+      "voice_ar": "rectangle_ar.mp3",
+      "voice_en": "rectangle_en.mp3"
+    },
+    {
+      "id": 225,
+      "word": "خُماسي",
+      "translation": "Pentagon",
+      "category": "Shapes",
+      "image": "pentagon.jpg",
+      "voice_ar": "pentagon_ar.mp3",
+      "voice_en": "pentagon_en.mp3"
+    },
+    {
+      "id": 226,
+      "word": "سُداسي",
+      "translation": "Hexagon",
+      "category": "Shapes",
+      "image": "hexagon.jpg",
+      "voice_ar": "hexagon_ar.mp3",
+      "voice_en": "hexagon_en.mp3"
+    },
+    {
+      "id": 227,
+      "word": "نَجْمَة",
+      "translation": "Star",
+      "category": "Shapes",
+      "image": "star.jpg",
+      "voice_ar": "star_ar.mp3",
+      "voice_en": "star_en.mp3"
+    },
+    {
+      "id": 228,
+      "word": "قَلْب",
+      "translation": "Heart",
+      "category": "Shapes",
+      "image": "heart.jpg",
+      "voice_ar": "heart_ar.mp3",
+      "voice_en": "heart_en.mp3"
+    },
+    {
+      "id": 229,
+      "word": "بَيْضَاوِي",
+      "translation": "Oval",
+      "category": "Shapes",
+      "image": "oval.jpg",
+      "voice_ar": "oval_ar.mp3",
+      "voice_en": "oval_en.mp3"
+    },
+    {
+      "id": 230,
+      "word": "مُكَعَّب",
+      "translation": "Cube",
+      "category": "Shapes",
+      "image": "cube.jpg",
+      "voice_ar": "cube_ar.mp3",
+      "voice_en": "cube_en.mp3"
+    },
+    {
+      "id": 231,
+      "word": "كُرَة",
+      "translation": "Sphere",
+      "category": "Shapes",
+      "image": "sphere.jpg",
+      "voice_ar": "sphere_ar.mp3",
+      "voice_en": "sphere_en.mp3"
+    },
+    {
+      "id": 232,
+      "word": "مخروط",
+      "translation": "Cone",
+      "category": "Shapes",
+      "image": "cone.jpg",
+      "voice_ar": "cone_ar.mp3",
+      "voice_en": "cone_en.mp3"
+    },
+    {
+      "id": 233,
+      "word": "أُسْطُوانَة",
+      "translation": "Cylinder",
+      "category": "Shapes",
+      "image": "cylinder.jpg",
+      "voice_ar": "cylinder_ar.mp3",
+      "voice_en": "cylinder_en.mp3"
+    },
+    {
+      "id": 234,
+      "word": "مُنْحَنٍ",
+      "translation": "Curve",
+      "category": "Shapes",
+      "image": "curve.jpg",
+      "voice_ar": "curve_ar.mp3",
+      "voice_en": "curve_en.mp3"
+    },
+    {
+      "id": 235,
+      "word": "شَكْل",
+      "translation": "Shape",
+      "category": "Shapes",
+      "image": "shape.jpg",
+      "voice_ar": "shape_ar.mp3",
+      "voice_en": "shape_en.mp3"
+    },
+    {
+      "id": 236,
+      "word": "شِبْه مُنْتَظِم",
+      "translation": "Semi-regular",
+      "category": "Shapes",
+      "image": "semi-regular.jpg",
+      "voice_ar": "semi-regular_ar.mp3",
+      "voice_en": "semi-regular_en.mp3"
+    },
+    {
+      "id": 237,
+      "word": "مُتَنَاظِر",
+      "translation": "Symmetrical",
+      "category": "Shapes",
+      "image": "symmetrical.jpg",
+      "voice_ar": "symmetrical_ar.mp3",
+      "voice_en": "symmetrical_en.mp3"
+    },
+    {
+      "id": 238,
+      "word": "زاوِيَة",
+      "translation": "Angle",
+      "category": "Shapes",
+      "image": "angle.jpg",
+      "voice_ar": "angle_ar.mp3",
+      "voice_en": "angle_en.mp3"
+    },
+    {
+      "id": 239,
+      "word": "حَافَة",
+      "translation": "Edge",
+      "category": "Shapes",
+      "image": "edge.jpg",
+      "voice_ar": "edge_ar.mp3",
+      "voice_en": "edge_en.mp3"
+    },
+    {
+      "id": 240,
+      "word": "رُكْن",
+      "translation": "Corner",
+      "category": "Shapes",
+      "image": "corner.jpg",
+      "voice_ar": "corner_ar.mp3",
+      "voice_en": "corner_en.mp3"
+    },
+    {
+      "id": 241,
+      "word": "وَاحِد",
+      "translation": "One",
+      "category": "Numbers",
+      "image": "one.jpg",
+      "voice_ar": "one_ar.mp3",
+      "voice_en": "one_en.mp3"
+    },
+    {
+      "id": 242,
+      "word": "اِثْنَان",
+      "translation": "Two",
+      "category": "Numbers",
+      "image": "two.jpg",
+      "voice_ar": "two_ar.mp3",
+      "voice_en": "two_en.mp3"
+    },
+    {
+      "id": 243,
+      "word": "ثَلَاثَة",
+      "translation": "Three",
+      "category": "Numbers",
+      "image": "three.jpg",
+      "voice_ar": "three_ar.mp3",
+      "voice_en": "three_en.mp3"
+    },
+    {
+      "id": 244,
+      "word": "أَرْبَعَة",
+      "translation": "Four",
+      "category": "Numbers",
+      "image": "four.jpg",
+      "voice_ar": "four_ar.mp3",
+      "voice_en": "four_en.mp3"
+    },
+    {
+      "id": 245,
+      "word": "خَمْسَة",
+      "translation": "Five",
+      "category": "Numbers",
+      "image": "five.jpg",
+      "voice_ar": "five_ar.mp3",
+      "voice_en": "five_en.mp3"
+    },
+    {
+      "id": 246,
+      "word": "سِتَّة",
+      "translation": "Six",
+      "category": "Numbers",
+      "image": "six.jpg",
+      "voice_ar": "six_ar.mp3",
+      "voice_en": "six_en.mp3"
+    },
+    {
+      "id": 247,
+      "word": "سَبْعَة",
+      "translation": "Seven",
+      "category": "Numbers",
+      "image": "seven.jpg",
+      "voice_ar": "seven_ar.mp3",
+      "voice_en": "seven_en.mp3"
+    },
+    {
+      "id": 248,
+      "word": "ثَمَانِيَة",
+      "translation": "Eight",
+      "category": "Numbers",
+      "image": "eight.jpg",
+      "voice_ar": "eight_ar.mp3",
+      "voice_en": "eight_en.mp3"
+    },
+    {
+      "id": 249,
+      "word": "تِسْعَة",
+      "translation": "Nine",
+      "category": "Numbers",
+      "image": "nine.jpg",
+      "voice_ar": "nine_ar.mp3",
+      "voice_en": "nine_en.mp3"
+    },
+    {
+      "id": 250,
+      "word": "عَشَرَة",
+      "translation": "Ten",
+      "category": "Numbers",
+      "image": "ten.jpg",
+      "voice_ar": "ten_ar.mp3",
+      "voice_en": "ten_en.mp3"
+    },
+    {
+      "id": 251,
+      "word": "أَحَدَ عَشَر",
+      "translation": "Eleven",
+      "category": "Numbers",
+      "image": "eleven.jpg",
+      "voice_ar": "eleven_ar.mp3",
+      "voice_en": "eleven_en.mp3"
+    },
+    {
+      "id": 252,
+      "word": "اِثْنَا عَشَر",
+      "translation": "Twelve",
+      "category": "Numbers",
+      "image": "twelve.jpg",
+      "voice_ar": "twelve_ar.mp3",
+      "voice_en": "twelve_en.mp3"
+    },
+    {
+      "id": 253,
+      "word": "ثَلَاثَةَ عَشَر",
+      "translation": "Thirteen",
+      "category": "Numbers",
+      "image": "thirteen.jpg",
+      "voice_ar": "thirteen_ar.mp3",
+      "voice_en": "thirteen_en.mp3"
+    },
+    {
+      "id": 254,
+      "word": "أَرْبَعَةَ عَشَر",
+      "translation": "Fourteen",
+      "category": "Numbers",
+      "image": "fourteen.jpg",
+      "voice_ar": "fourteen_ar.mp3",
+      "voice_en": "fourteen_en.mp3"
+    },
+    {
+      "id": 255,
+      "word": "خَمْسَةَ عَشَر",
+      "translation": "Fifteen",
+      "category": "Numbers",
+      "image": "fifteen.jpg",
+      "voice_ar": "fifteen_ar.mp3",
+      "voice_en": "fifteen_en.mp3"
+    },
+    {
+      "id": 256,
+      "word": "سِتَّةَ عَشَر",
+      "translation": "Sixteen",
+      "category": "Numbers",
+      "image": "sixteen.jpg",
+      "voice_ar": "sixteen_ar.mp3",
+      "voice_en": "sixteen_en.mp3"
+    },
+    {
+      "id": 257,
+      "word": "سَبْعَةَ عَشَر",
+      "translation": "Seventeen",
+      "category": "Numbers",
+      "image": "seventeen.jpg",
+      "voice_ar": "seventeen_ar.mp3",
+      "voice_en": "seventeen_en.mp3"
+    },
+    {
+      "id": 258,
+      "word": "ثَمَانِيَةَ عَشَر",
+      "translation": "Eighteen",
+      "category": "Numbers",
+      "image": "eighteen.jpg",
+      "voice_ar": "eighteen_ar.mp3",
+      "voice_en": "eighteen_en.mp3"
+    },
+    {
+      "id": 259,
+      "word": "تِسْعَةَ عَشَر",
+      "translation": "Nineteen",
+      "category": "Numbers",
+      "image": "nineteen.jpg",
+      "voice_ar": "nineteen_ar.mp3",
+      "voice_en": "nineteen_en.mp3"
+    },
+    {
+      "id": 260,
+      "word": "عِشْرُون",
+      "translation": "Twenty",
+      "category": "Numbers",
+      "image": "twenty.jpg",
+      "voice_ar": "twenty_ar.mp3",
+      "voice_en": "twenty_en.mp3"
+    },
+    {
+      "id": 261,
+      "word": "أَب",
+      "translation": "Father",
+      "category": "Family",
+      "image": "father.jpg",
+      "voice_ar": "father_ar.mp3",
+      "voice_en": "father_en.mp3"
+    },
+    {
+      "id": 262,
+      "word": "أُمّ",
+      "translation": "Mother",
+      "category": "Family",
+      "image": "mother.jpg",
+      "voice_ar": "mother_ar.mp3",
+      "voice_en": "mother_en.mp3"
+    },
+    {
+      "id": 263,
+      "word": "أَخ",
+      "translation": "Brother",
+      "category": "Family",
+      "image": "brother.jpg",
+      "voice_ar": "brother_ar.mp3",
+      "voice_en": "brother_en.mp3"
+    },
+    {
+      "id": 264,
+      "word": "أُخْت",
+      "translation": "Sister",
+      "category": "Family",
+      "image": "sister.jpg",
+      "voice_ar": "sister_ar.mp3",
+      "voice_en": "sister_en.mp3"
+    },
+    {
+      "id": 265,
+      "word": "جَدّ",
+      "translation": "Grandfather",
+      "category": "Family",
+      "image": "grandfather.jpg",
+      "voice_ar": "grandfather_ar.mp3",
+      "voice_en": "grandfather_en.mp3"
+    },
+    {
+      "id": 266,
+      "word": "جَدَّة",
+      "translation": "Grandmother",
+      "category": "Family",
+      "image": "grandmother.jpg",
+      "voice_ar": "grandmother_ar.mp3",
+      "voice_en": "grandmother_en.mp3"
+    },
+    {
+      "id": 267,
+      "word": "عَمّ",
+      "translation": "Uncle (father's side)",
+      "category": "Family",
+      "image": "uncle_(father's_side).jpg",
+      "voice_ar": "uncle_(father's_side)_ar.mp3",
+      "voice_en": "uncle_(father's_side)_en.mp3"
+    },
+    {
+      "id": 268,
+      "word": "عَمَّة",
+      "translation": "Aunt (father's side)",
+      "category": "Family",
+      "image": "aunt_(father's_side).jpg",
+      "voice_ar": "aunt_(father's_side)_ar.mp3",
+      "voice_en": "aunt_(father's_side)_en.mp3"
+    },
+    {
+      "id": 269,
+      "word": "خَال",
+      "translation": "Uncle (mother's side)",
+      "category": "Family",
+      "image": "uncle_(mother's_side).jpg",
+      "voice_ar": "uncle_(mother's_side)_ar.mp3",
+      "voice_en": "uncle_(mother's_side)_en.mp3"
+    },
+    {
+      "id": 270,
+      "word": "خَالَة",
+      "translation": "Aunt (mother's side)",
+      "category": "Family",
+      "image": "aunt_(mother's_side).jpg",
+      "voice_ar": "aunt_(mother's_side)_ar.mp3",
+      "voice_en": "aunt_(mother's_side)_en.mp3"
+    },
+    {
+      "id": 271,
+      "word": "زَوْج",
+      "translation": "Husband",
+      "category": "Family",
+      "image": "husband.jpg",
+      "voice_ar": "husband_ar.mp3",
+      "voice_en": "husband_en.mp3"
+    },
+    {
+      "id": 272,
+      "word": "زَوْجَة",
+      "translation": "Wife",
+      "category": "Family",
+      "image": "wife.jpg",
+      "voice_ar": "wife_ar.mp3",
+      "voice_en": "wife_en.mp3"
+    },
+    {
+      "id": 273,
+      "word": "اِبْن",
+      "translation": "Son",
+      "category": "Family",
+      "image": "son.jpg",
+      "voice_ar": "son_ar.mp3",
+      "voice_en": "son_en.mp3"
+    },
+    {
+      "id": 274,
+      "word": "بِنْت",
+      "translation": "Daughter",
+      "category": "Family",
+      "image": "daughter.jpg",
+      "voice_ar": "daughter_ar.mp3",
+      "voice_en": "daughter_en.mp3"
+    },
+    {
+      "id": 275,
+      "word": "حَفِيد",
+      "translation": "Grandson",
+      "category": "Family",
+      "image": "grandson.jpg",
+      "voice_ar": "grandson_ar.mp3",
+      "voice_en": "grandson_en.mp3"
+    },
+    {
+      "id": 276,
+      "word": "حَفِيدَة",
+      "translation": "Granddaughter",
+      "category": "Family",
+      "image": "granddaughter.jpg",
+      "voice_ar": "granddaughter_ar.mp3",
+      "voice_en": "granddaughter_en.mp3"
+    },
+    {
+      "id": 277,
+      "word": "قَرِيب",
+      "translation": "Relative",
+      "category": "Family",
+      "image": "relative.jpg",
+      "voice_ar": "relative_ar.mp3",
+      "voice_en": "relative_en.mp3"
+    },
+    {
+      "id": 278,
+      "word": "وَالِد",
+      "translation": "Parent",
+      "category": "Family",
+      "image": "parent.jpg",
+      "voice_ar": "parent_ar.mp3",
+      "voice_en": "parent_en.mp3"
+    },
+    {
+      "id": 279,
+      "word": "طِفْل",
+      "translation": "Child",
+      "category": "Family",
+      "image": "child.jpg",
+      "voice_ar": "child_ar.mp3",
+      "voice_en": "child_en.mp3"
+    },
+    {
+      "id": 280,
+      "word": "عَائِلَة",
+      "translation": "Family",
+      "category": "Family",
+      "image": "family.jpg",
+      "voice_ar": "family_ar.mp3",
+      "voice_en": "family_en.mp3"
+    },
+    {
+      "id": 281,
+      "word": "الأَحَد",
+      "translation": "Sunday",
+      "category": "Days of the Week",
+      "image": "sunday.jpg",
+      "voice_ar": "sunday_ar.mp3",
+      "voice_en": "sunday_en.mp3"
+    },
+    {
+      "id": 282,
+      "word": "الاثْنَيْن",
+      "translation": "Monday",
+      "category": "Days of the Week",
+      "image": "monday.jpg",
+      "voice_ar": "monday_ar.mp3",
+      "voice_en": "monday_en.mp3"
+    },
+    {
+      "id": 283,
+      "word": "الثُّلَاثَاء",
+      "translation": "Tuesday",
+      "category": "Days of the Week",
+      "image": "tuesday.jpg",
+      "voice_ar": "tuesday_ar.mp3",
+      "voice_en": "tuesday_en.mp3"
+    },
+    {
+      "id": 284,
+      "word": "الأَرْبِعَاء",
+      "translation": "Wednesday",
+      "category": "Days of the Week",
+      "image": "wednesday.jpg",
+      "voice_ar": "wednesday_ar.mp3",
+      "voice_en": "wednesday_en.mp3"
+    },
+    {
+      "id": 285,
+      "word": "الخَمِيس",
+      "translation": "Thursday",
+      "category": "Days of the Week",
+      "image": "thursday.jpg",
+      "voice_ar": "thursday_ar.mp3",
+      "voice_en": "thursday_en.mp3"
+    },
+    {
+      "id": 286,
+      "word": "الجُمُعَة",
+      "translation": "Friday",
+      "category": "Days of the Week",
+      "image": "friday.jpg",
+      "voice_ar": "friday_ar.mp3",
+      "voice_en": "friday_en.mp3"
+    },
+    {
+      "id": 287,
+      "word": "السَّبْت",
+      "translation": "Saturday",
+      "category": "Days of the Week",
+      "image": "saturday.jpg",
+      "voice_ar": "saturday_ar.mp3",
+      "voice_en": "saturday_en.mp3"
+    },
+    {
+      "id": 288,
+      "word": "عُطْلَة",
+      "translation": "Holiday",
+      "category": "Days of the Week",
+      "image": "holiday.jpg",
+      "voice_ar": "holiday_ar.mp3",
+      "voice_en": "holiday_en.mp3"
+    },
+    {
+      "id": 289,
+      "word": "يَوْم",
+      "translation": "Day",
+      "category": "Days of the Week",
+      "image": "day.jpg",
+      "voice_ar": "day_ar.mp3",
+      "voice_en": "day_en.mp3"
+    },
+    {
+      "id": 290,
+      "word": "أُسْبُوع",
+      "translation": "Week",
+      "category": "Days of the Week",
+      "image": "week.jpg",
+      "voice_ar": "week_ar.mp3",
+      "voice_en": "week_en.mp3"
+    },
+    {
+      "id": 291,
+      "word": "يَنَايِر",
+      "translation": "January",
+      "category": "Months of the Year",
+      "image": "january.jpg",
+      "voice_ar": "january_ar.mp3",
+      "voice_en": "january_en.mp3"
+    },
+    {
+      "id": 292,
+      "word": "فِبْرَايِر",
+      "translation": "February",
+      "category": "Months of the Year",
+      "image": "february.jpg",
+      "voice_ar": "february_ar.mp3",
+      "voice_en": "february_en.mp3"
+    },
+    {
+      "id": 293,
+      "word": "مَارِس",
+      "translation": "March",
+      "category": "Months of the Year",
+      "image": "march.jpg",
+      "voice_ar": "march_ar.mp3",
+      "voice_en": "march_en.mp3"
+    },
+    {
+      "id": 294,
+      "word": "أَبْرِيل",
+      "translation": "April",
+      "category": "Months of the Year",
+      "image": "april.jpg",
+      "voice_ar": "april_ar.mp3",
+      "voice_en": "april_en.mp3"
+    },
+    {
+      "id": 295,
+      "word": "مَايُو",
+      "translation": "May",
+      "category": "Months of the Year",
+      "image": "may.jpg",
+      "voice_ar": "may_ar.mp3",
+      "voice_en": "may_en.mp3"
+    },
+    {
+      "id": 296,
+      "word": "يُونْيُو",
+      "translation": "June",
+      "category": "Months of the Year",
+      "image": "june.jpg",
+      "voice_ar": "june_ar.mp3",
+      "voice_en": "june_en.mp3"
+    },
+    {
+      "id": 297,
+      "word": "يُولْيُو",
+      "translation": "July",
+      "category": "Months of the Year",
+      "image": "july.jpg",
+      "voice_ar": "july_ar.mp3",
+      "voice_en": "july_en.mp3"
+    },
+    {
+      "id": 298,
+      "word": "أَغُسْطُس",
+      "translation": "August",
+      "category": "Months of the Year",
+      "image": "august.jpg",
+      "voice_ar": "august_ar.mp3",
+      "voice_en": "august_en.mp3"
+    },
+    {
+      "id": 299,
+      "word": "سِبْتَمْبَر",
+      "translation": "September",
+      "category": "Months of the Year",
+      "image": "september.jpg",
+      "voice_ar": "september_ar.mp3",
+      "voice_en": "september_en.mp3"
+    },
+    {
+      "id": 300,
+      "word": "أُكْتُوبَر",
+      "translation": "October",
+      "category": "Months of the Year",
+      "image": "october.jpg",
+      "voice_ar": "october_ar.mp3",
+      "voice_en": "october_en.mp3"
+    },
+    {
+      "id": 301,
+      "word": "نُوفِمْبَر",
+      "translation": "November",
+      "category": "Months of the Year",
+      "image": "november.jpg",
+      "voice_ar": "november_ar.mp3",
+      "voice_en": "november_en.mp3"
+    },
+    {
+      "id": 302,
+      "word": "دِيسَمْبَر",
+      "translation": "December",
+      "category": "Months of the Year",
+      "image": "december.jpg",
+      "voice_ar": "december_ar.mp3",
+      "voice_en": "december_en.mp3"
+    },
+    {
+      "id": 303,
+      "word": "شَهْر",
+      "translation": "Month",
+      "category": "Months of the Year",
+      "image": "month.jpg",
+      "voice_ar": "month_ar.mp3",
+      "voice_en": "month_en.mp3"
+    },
+    {
+      "id": 304,
+      "word": "سَنَة",
+      "translation": "Year",
+      "category": "Months of the Year",
+      "image": "year.jpg",
+      "voice_ar": "year_ar.mp3",
+      "voice_en": "year_en.mp3"
+    },
+    {
+      "id": 305,
+      "word": "تَارِيخ",
+      "translation": "Date",
+      "category": "Months of the Year",
+      "image": "date.jpg",
+      "voice_ar": "date_ar.mp3",
+      "voice_en": "date_en.mp3"
+    },
+    {
+      "id": 306,
+      "word": "فَصْل",
+      "translation": "Season",
+      "category": "Months of the Year",
+      "image": "season.jpg",
+      "voice_ar": "season_ar.mp3",
+      "voice_en": "season_en.mp3"
+    },
+    {
+      "id": 307,
+      "word": "رَبِيع",
+      "translation": "Spring",
+      "category": "Months of the Year",
+      "image": "spring.jpg",
+      "voice_ar": "spring_ar.mp3",
+      "voice_en": "spring_en.mp3"
+    },
+    {
+      "id": 308,
+      "word": "صَيْف",
+      "translation": "Summer",
+      "category": "Months of the Year",
+      "image": "summer.jpg",
+      "voice_ar": "summer_ar.mp3",
+      "voice_en": "summer_en.mp3"
+    },
+    {
+      "id": 309,
+      "word": "خَرِيف",
+      "translation": "Autumn",
+      "category": "Months of the Year",
+      "image": "autumn.jpg",
+      "voice_ar": "autumn_ar.mp3",
+      "voice_en": "autumn_en.mp3"
+    },
+    {
+      "id": 310,
+      "word": "شِتَاء",
+      "translation": "Winter",
+      "category": "Months of the Year",
+      "image": "winter.jpg",
+      "voice_ar": "winter_ar.mp3",
+      "voice_en": "winter_en.mp3"
+    },
+    {
+      "id": 311,
+      "word": "سَاعَة",
+      "translation": "Hour",
+      "category": "Time",
+      "image": "hour.jpg",
+      "voice_ar": "hour_ar.mp3",
+      "voice_en": "hour_en.mp3"
+    },
+    {
+      "id": 312,
+      "word": "دَقِيقَة",
+      "translation": "Minute",
+      "category": "Time",
+      "image": "minute.jpg",
+      "voice_ar": "minute_ar.mp3",
+      "voice_en": "minute_en.mp3"
+    },
+    {
+      "id": 313,
+      "word": "ثَانِيَة",
+      "translation": "Second",
+      "category": "Time",
+      "image": "second.jpg",
+      "voice_ar": "second_ar.mp3",
+      "voice_en": "second_en.mp3"
+    },
+    {
+      "id": 314,
+      "word": "صَبَاح",
+      "translation": "Morning",
+      "category": "Time",
+      "image": "morning.jpg",
+      "voice_ar": "morning_ar.mp3",
+      "voice_en": "morning_en.mp3"
+    },
+    {
+      "id": 315,
+      "word": "ظُهْر",
+      "translation": "Noon",
+      "category": "Time",
+      "image": "noon.jpg",
+      "voice_ar": "noon_ar.mp3",
+      "voice_en": "noon_en.mp3"
+    },
+    {
+      "id": 316,
+      "word": "مَسَاء",
+      "translation": "Evening",
+      "category": "Time",
+      "image": "evening.jpg",
+      "voice_ar": "evening_ar.mp3",
+      "voice_en": "evening_en.mp3"
+    },
+    {
+      "id": 317,
+      "word": "لَيْل",
+      "translation": "Night",
+      "category": "Time",
+      "image": "night.jpg",
+      "voice_ar": "night_ar.mp3",
+      "voice_en": "night_en.mp3"
+    },
+    {
+      "id": 318,
+      "word": "بَاكِرًا",
+      "translation": "Early",
+      "category": "Time",
+      "image": "early.jpg",
+      "voice_ar": "early_ar.mp3",
+      "voice_en": "early_en.mp3"
+    },
+    {
+      "id": 319,
+      "word": "مُتَأَخِّر",
+      "translation": "Late",
+      "category": "Time",
+      "image": "late.jpg",
+      "voice_ar": "late_ar.mp3",
+      "voice_en": "late_en.mp3"
+    },
+    {
+      "id": 320,
+      "word": "الآن",
+      "translation": "Now",
+      "category": "Time",
+      "image": "now.jpg",
+      "voice_ar": "now_ar.mp3",
+      "voice_en": "now_en.mp3"
+    },
+    {
+      "id": 321,
+      "word": "بَعْد",
+      "translation": "After",
+      "category": "Time",
+      "image": "after.jpg",
+      "voice_ar": "after_ar.mp3",
+      "voice_en": "after_en.mp3"
+    },
+    {
+      "id": 322,
+      "word": "قَبْل",
+      "translation": "Before",
+      "category": "Time",
+      "image": "before.jpg",
+      "voice_ar": "before_ar.mp3",
+      "voice_en": "before_en.mp3"
+    },
+    {
+      "id": 323,
+      "word": "يَوْمِيًّا",
+      "translation": "Daily",
+      "category": "Time",
+      "image": "daily.jpg",
+      "voice_ar": "daily_ar.mp3",
+      "voice_en": "daily_en.mp3"
+    },
+    {
+      "id": 324,
+      "word": "غَدًا",
+      "translation": "Tomorrow",
+      "category": "Time",
+      "image": "tomorrow.jpg",
+      "voice_ar": "tomorrow_ar.mp3",
+      "voice_en": "tomorrow_en.mp3"
+    },
+    {
+      "id": 325,
+      "word": "أَمْس",
+      "translation": "Yesterday",
+      "category": "Time",
+      "image": "yesterday.jpg",
+      "voice_ar": "yesterday_ar.mp3",
+      "voice_en": "yesterday_en.mp3"
+    },
+    {
+      "id": 326,
+      "word": "مَوْعِد",
+      "translation": "Appointment",
+      "category": "Time",
+      "image": "appointment.jpg",
+      "voice_ar": "appointment_ar.mp3",
+      "voice_en": "appointment_en.mp3"
+    },
+    {
+      "id": 327,
+      "word": "تَوْقِيت",
+      "translation": "Timing",
+      "category": "Time",
+      "image": "timing.jpg",
+      "voice_ar": "timing_ar.mp3",
+      "voice_en": "timing_en.mp3"
+    },
+    {
+      "id": 328,
+      "word": "زَمَن",
+      "translation": "Time",
+      "category": "Time",
+      "image": "time.jpg",
+      "voice_ar": "time_ar.mp3",
+      "voice_en": "time_en.mp3"
+    },
+    {
+      "id": 329,
+      "word": "حَالًا",
+      "translation": "Immediately",
+      "category": "Time",
+      "image": "immediately.jpg",
+      "voice_ar": "immediately_ar.mp3",
+      "voice_en": "immediately_en.mp3"
+    },
+    {
+      "id": 330,
+      "word": "مُدَّة",
+      "translation": "Duration",
+      "category": "Time",
+      "image": "duration.jpg",
+      "voice_ar": "duration_ar.mp3",
+      "voice_en": "duration_en.mp3"
+    },
+    {
+      "id": 331,
+      "word": "كَبِير",
+      "translation": "Big",
+      "category": "Adjectives",
+      "image": "big.jpg",
+      "voice_ar": "big_ar.mp3",
+      "voice_en": "big_en.mp3"
+    },
+    {
+      "id": 332,
+      "word": "صَغِير",
+      "translation": "Small",
+      "category": "Adjectives",
+      "image": "small.jpg",
+      "voice_ar": "small_ar.mp3",
+      "voice_en": "small_en.mp3"
+    },
+    {
+      "id": 333,
+      "word": "طَوِيل",
+      "translation": "Tall",
+      "category": "Adjectives",
+      "image": "tall.jpg",
+      "voice_ar": "tall_ar.mp3",
+      "voice_en": "tall_en.mp3"
+    },
+    {
+      "id": 334,
+      "word": "قَصِير",
+      "translation": "Short",
+      "category": "Adjectives",
+      "image": "short.jpg",
+      "voice_ar": "short_ar.mp3",
+      "voice_en": "short_en.mp3"
+    },
+    {
+      "id": 335,
+      "word": "سَرِيع",
+      "translation": "Fast",
+      "category": "Adjectives",
+      "image": "fast.jpg",
+      "voice_ar": "fast_ar.mp3",
+      "voice_en": "fast_en.mp3"
+    },
+    {
+      "id": 336,
+      "word": "بَطِيء",
+      "translation": "Slow",
+      "category": "Adjectives",
+      "image": "slow.jpg",
+      "voice_ar": "slow_ar.mp3",
+      "voice_en": "slow_en.mp3"
+    },
+    {
+      "id": 337,
+      "word": "جَدِيد",
+      "translation": "New",
+      "category": "Adjectives",
+      "image": "new.jpg",
+      "voice_ar": "new_ar.mp3",
+      "voice_en": "new_en.mp3"
+    },
+    {
+      "id": 338,
+      "word": "قَدِيم",
+      "translation": "Old",
+      "category": "Adjectives",
+      "image": "old.jpg",
+      "voice_ar": "old_ar.mp3",
+      "voice_en": "old_en.mp3"
+    },
+    {
+      "id": 339,
+      "word": "نَظِيف",
+      "translation": "Clean",
+      "category": "Adjectives",
+      "image": "clean.jpg",
+      "voice_ar": "clean_ar.mp3",
+      "voice_en": "clean_en.mp3"
+    },
+    {
+      "id": 340,
+      "word": "وَسِخ",
+      "translation": "Dirty",
+      "category": "Adjectives",
+      "image": "dirty.jpg",
+      "voice_ar": "dirty_ar.mp3",
+      "voice_en": "dirty_en.mp3"
+    },
+    {
+      "id": 341,
+      "word": "جَمِيل",
+      "translation": "Beautiful",
+      "category": "Adjectives",
+      "image": "beautiful.jpg",
+      "voice_ar": "beautiful_ar.mp3",
+      "voice_en": "beautiful_en.mp3"
+    },
+    {
+      "id": 342,
+      "word": "قَبِيح",
+      "translation": "Ugly",
+      "category": "Adjectives",
+      "image": "ugly.jpg",
+      "voice_ar": "ugly_ar.mp3",
+      "voice_en": "ugly_en.mp3"
+    },
+    {
+      "id": 343,
+      "word": "رَخِيص",
+      "translation": "Cheap",
+      "category": "Adjectives",
+      "image": "cheap.jpg",
+      "voice_ar": "cheap_ar.mp3",
+      "voice_en": "cheap_en.mp3"
+    },
+    {
+      "id": 344,
+      "word": "غَالٍ",
+      "translation": "Expensive",
+      "category": "Adjectives",
+      "image": "expensive.jpg",
+      "voice_ar": "expensive_ar.mp3",
+      "voice_en": "expensive_en.mp3"
+    },
+    {
+      "id": 345,
+      "word": "قَوِي",
+      "translation": "Strong",
+      "category": "Adjectives",
+      "image": "strong.jpg",
+      "voice_ar": "strong_ar.mp3",
+      "voice_en": "strong_en.mp3"
+    },
+    {
+      "id": 346,
+      "word": "ضَعِيف",
+      "translation": "Weak",
+      "category": "Adjectives",
+      "image": "weak.jpg",
+      "voice_ar": "weak_ar.mp3",
+      "voice_en": "weak_en.mp3"
+    },
+    {
+      "id": 347,
+      "word": "سَعِيد",
+      "translation": "Happy",
+      "category": "Adjectives",
+      "image": "happy.jpg",
+      "voice_ar": "happy_ar.mp3",
+      "voice_en": "happy_en.mp3"
+    },
+    {
+      "id": 348,
+      "word": "سَهْل",
+      "translation": "Easy",
+      "category": "Adjectives",
+      "image": "easy.jpg",
+      "voice_ar": "easy_ar.mp3",
+      "voice_en": "easy_en.mp3"
+    },
+    {
+      "id": 349,
+      "word": "صَعْب",
+      "translation": "Difficult",
+      "category": "Adjectives",
+      "image": "difficult.jpg",
+      "voice_ar": "difficult_ar.mp3",
+      "voice_en": "difficult_en.mp3"
+    },
+    {
+      "id": 350,
+      "word": "هَادِئ",
+      "translation": "Calm",
+      "category": "Adjectives",
+      "image": "calm.jpg",
+      "voice_ar": "calm_ar.mp3",
+      "voice_en": "calm_en.mp3"
+    },
+    {
+      "id": 351,
+      "word": "سَرِير",
+      "translation": "Bed",
+      "category": "Home Items",
+      "image": "bed.jpg",
+      "voice_ar": "bed_ar.mp3",
+      "voice_en": "bed_en.mp3"
+    },
+    {
+      "id": 352,
+      "word": "كُرْسِي",
+      "translation": "Chair",
+      "category": "Home Items",
+      "image": "chair.jpg",
+      "voice_ar": "chair_ar.mp3",
+      "voice_en": "chair_en.mp3"
+    },
+    {
+      "id": 353,
+      "word": "طَاوِلَة",
+      "translation": "Table",
+      "category": "Home Items",
+      "image": "table.jpg",
+      "voice_ar": "table_ar.mp3",
+      "voice_en": "table_en.mp3"
+    },
+    {
+      "id": 354,
+      "word": "مِرْوَحَة",
+      "translation": "Fan",
+      "category": "Home Items",
+      "image": "fan.jpg",
+      "voice_ar": "fan_ar.mp3",
+      "voice_en": "fan_en.mp3"
+    },
+    {
+      "id": 355,
+      "word": "ثَلَّاجَة",
+      "translation": "Fridge",
+      "category": "Home Items",
+      "image": "fridge.jpg",
+      "voice_ar": "fridge_ar.mp3",
+      "voice_en": "fridge_en.mp3"
+    },
+    {
+      "id": 356,
+      "word": "غَسَّالَة",
+      "translation": "Washing Machine",
+      "category": "Home Items",
+      "image": "washing_machine.jpg",
+      "voice_ar": "washing_machine_ar.mp3",
+      "voice_en": "washing_machine_en.mp3"
+    },
+    {
+      "id": 357,
+      "word": "فُرْن",
+      "translation": "Oven",
+      "category": "Home Items",
+      "image": "oven.jpg",
+      "voice_ar": "oven_ar.mp3",
+      "voice_en": "oven_en.mp3"
+    },
+    {
+      "id": 358,
+      "word": "مِكْنَسَة",
+      "translation": "Broom",
+      "category": "Home Items",
+      "image": "broom.jpg",
+      "voice_ar": "broom_ar.mp3",
+      "voice_en": "broom_en.mp3"
+    },
+    {
+      "id": 359,
+      "word": "مِصْبَاح",
+      "translation": "Lamp",
+      "category": "Home Items",
+      "image": "lamp.jpg",
+      "voice_ar": "lamp_ar.mp3",
+      "voice_en": "lamp_en.mp3"
+    },
+    {
+      "id": 360,
+      "word": "سَتَائِر",
+      "translation": "Curtains",
+      "category": "Home Items",
+      "image": "curtains.jpg",
+      "voice_ar": "curtains_ar.mp3",
+      "voice_en": "curtains_en.mp3"
+    },
+    {
+      "id": 361,
+      "word": "مِرْآة",
+      "translation": "Mirror",
+      "category": "Home Items",
+      "image": "mirror.jpg",
+      "voice_ar": "mirror_ar.mp3",
+      "voice_en": "mirror_en.mp3"
+    },
+    {
+      "id": 362,
+      "word": "سَجَّادَة",
+      "translation": "Carpet",
+      "category": "Home Items",
+      "image": "carpet.jpg",
+      "voice_ar": "carpet_ar.mp3",
+      "voice_en": "carpet_en.mp3"
+    },
+    {
+      "id": 363,
+      "word": "هَاتِف",
+      "translation": "Phone",
+      "category": "Home Items",
+      "image": "phone.jpg",
+      "voice_ar": "phone_ar.mp3",
+      "voice_en": "phone_en.mp3"
+    },
+    {
+      "id": 364,
+      "word": "صَابُون",
+      "translation": "Soap",
+      "category": "Home Items",
+      "image": "soap.jpg",
+      "voice_ar": "soap_ar.mp3",
+      "voice_en": "soap_en.mp3"
+    },
+    {
+      "id": 365,
+      "word": "مِنْشَفَة",
+      "translation": "Towel",
+      "category": "Home Items",
+      "image": "towel.jpg",
+      "voice_ar": "towel_ar.mp3",
+      "voice_en": "towel_en.mp3"
+    },
+    {
+      "id": 366,
+      "word": "خِزَانَة",
+      "translation": "Closet",
+      "category": "Home Items",
+      "image": "closet.jpg",
+      "voice_ar": "closet_ar.mp3",
+      "voice_en": "closet_en.mp3"
+    },
+    {
+      "id": 367,
+      "word": "بَاب",
+      "translation": "Door",
+      "category": "Home Items",
+      "image": "door.jpg",
+      "voice_ar": "door_ar.mp3",
+      "voice_en": "door_en.mp3"
+    },
+    {
+      "id": 368,
+      "word": "نَافِذَة",
+      "translation": "Window",
+      "category": "Home Items",
+      "image": "window.jpg",
+      "voice_ar": "window_ar.mp3",
+      "voice_en": "window_en.mp3"
+    },
+    {
+      "id": 369,
+      "word": "حَوْض",
+      "translation": "Sink",
+      "category": "Home Items",
+      "image": "sink.jpg",
+      "voice_ar": "sink_ar.mp3",
+      "voice_en": "sink_en.mp3"
+    },
+    {
+      "id": 370,
+      "word": "مِفْتَاح",
+      "translation": "Key",
+      "category": "Home Items",
+      "image": "key.jpg",
+      "voice_ar": "key_ar.mp3",
+      "voice_en": "key_en.mp3"
+    },
+    {
+      "id": 371,
+      "word": "حَاسُوب",
+      "translation": "Computer",
+      "category": "Technology",
+      "image": "computer.jpg",
+      "voice_ar": "computer_ar.mp3",
+      "voice_en": "computer_en.mp3"
+    },
+    {
+      "id": 372,
+      "word": "هَاتِف ذَكِي",
+      "translation": "Smartphone",
+      "category": "Technology",
+      "image": "smartphone.jpg",
+      "voice_ar": "smartphone_ar.mp3",
+      "voice_en": "smartphone_en.mp3"
+    },
+    {
+      "id": 373,
+      "word": "جِهَاز لَوحِي",
+      "translation": "Tablet",
+      "category": "Technology",
+      "image": "tablet.jpg",
+      "voice_ar": "tablet_ar.mp3",
+      "voice_en": "tablet_en.mp3"
+    },
+    {
+      "id": 374,
+      "word": "طَابِعَة",
+      "translation": "Printer",
+      "category": "Technology",
+      "image": "printer.jpg",
+      "voice_ar": "printer_ar.mp3",
+      "voice_en": "printer_en.mp3"
+    },
+    {
+      "id": 375,
+      "word": "شَاحِن",
+      "translation": "Charger",
+      "category": "Technology",
+      "image": "charger.jpg",
+      "voice_ar": "charger_ar.mp3",
+      "voice_en": "charger_en.mp3"
+    },
+    {
+      "id": 376,
+      "word": "لَاقِط صَوْت",
+      "translation": "Microphone",
+      "category": "Technology",
+      "image": "microphone.jpg",
+      "voice_ar": "microphone_ar.mp3",
+      "voice_en": "microphone_en.mp3"
+    },
+    {
+      "id": 377,
+      "word": "سَمَّاعَة",
+      "translation": "Headphones",
+      "category": "Technology",
+      "image": "headphones.jpg",
+      "voice_ar": "headphones_ar.mp3",
+      "voice_en": "headphones_en.mp3"
+    },
+    {
+      "id": 378,
+      "word": "كَمِيرَا",
+      "translation": "Camera",
+      "category": "Technology",
+      "image": "camera.jpg",
+      "voice_ar": "camera_ar.mp3",
+      "voice_en": "camera_en.mp3"
+    },
+    {
+      "id": 379,
+      "word": "إِنْتَرْنِت",
+      "translation": "Internet",
+      "category": "Technology",
+      "image": "internet.jpg",
+      "voice_ar": "internet_ar.mp3",
+      "voice_en": "internet_en.mp3"
+    },
+    {
+      "id": 380,
+      "word": "رَام",
+      "translation": "RAM",
+      "category": "Technology",
+      "image": "ram.jpg",
+      "voice_ar": "ram_ar.mp3",
+      "voice_en": "ram_en.mp3"
+    },
+    {
+      "id": 381,
+      "word": "مِعَالِج",
+      "translation": "Processor",
+      "category": "Technology",
+      "image": "processor.jpg",
+      "voice_ar": "processor_ar.mp3",
+      "voice_en": "processor_en.mp3"
+    },
+    {
+      "id": 382,
+      "word": "شَاشَة",
+      "translation": "Screen",
+      "category": "Technology",
+      "image": "screen.jpg",
+      "voice_ar": "screen_ar.mp3",
+      "voice_en": "screen_en.mp3"
+    },
+    {
+      "id": 383,
+      "word": "فَأْرَة",
+      "translation": "Mouse",
+      "category": "Technology",
+      "image": "mouse.jpg",
+      "voice_ar": "mouse_ar.mp3",
+      "voice_en": "mouse_en.mp3"
+    },
+    {
+      "id": 384,
+      "word": "لَوْحَة مَفَاتِيح",
+      "translation": "Keyboard",
+      "category": "Technology",
+      "image": "keyboard.jpg",
+      "voice_ar": "keyboard_ar.mp3",
+      "voice_en": "keyboard_en.mp3"
+    },
+    {
+      "id": 385,
+      "word": "تَطْبِيق",
+      "translation": "App",
+      "category": "Technology",
+      "image": "app.jpg",
+      "voice_ar": "app_ar.mp3",
+      "voice_en": "app_en.mp3"
+    },
+    {
+      "id": 386,
+      "word": "بَرْمَجِيَّة",
+      "translation": "Software",
+      "category": "Technology",
+      "image": "software.jpg",
+      "voice_ar": "software_ar.mp3",
+      "voice_en": "software_en.mp3"
+    },
+    {
+      "id": 387,
+      "word": "مَوْقِع",
+      "translation": "Website",
+      "category": "Technology",
+      "image": "website.jpg",
+      "voice_ar": "website_ar.mp3",
+      "voice_en": "website_en.mp3"
+    },
+    {
+      "id": 388,
+      "word": "مُتَصَفِّح",
+      "translation": "Browser",
+      "category": "Technology",
+      "image": "browser.jpg",
+      "voice_ar": "browser_ar.mp3",
+      "voice_en": "browser_en.mp3"
+    },
+    {
+      "id": 389,
+      "word": "رَقَائِق",
+      "translation": "Chips",
+      "category": "Technology",
+      "image": "chips.jpg",
+      "voice_ar": "chips_ar.mp3",
+      "voice_en": "chips_en.mp3"
+    },
+    {
+      "id": 390,
+      "word": "تَقْنِيَة",
+      "translation": "Technology",
+      "category": "Technology",
+      "image": "technology.jpg",
+      "voice_ar": "technology_ar.mp3",
+      "voice_en": "technology_en.mp3"
+    },
+    {
+      "id": 391,
+      "word": "صَلَاة",
+      "translation": "Prayer",
+      "category": "Islamic Terms",
+      "image": "prayer.jpg",
+      "voice_ar": "prayer_ar.mp3",
+      "voice_en": "prayer_en.mp3"
+    },
+    {
+      "id": 392,
+      "word": "زَكَاة",
+      "translation": "Charity",
+      "category": "Islamic Terms",
+      "image": "charity.jpg",
+      "voice_ar": "charity_ar.mp3",
+      "voice_en": "charity_en.mp3"
+    },
+    {
+      "id": 393,
+      "word": "صَوْم",
+      "translation": "Fasting",
+      "category": "Islamic Terms",
+      "image": "fasting.jpg",
+      "voice_ar": "fasting_ar.mp3",
+      "voice_en": "fasting_en.mp3"
+    },
+    {
+      "id": 394,
+      "word": "حَجّ",
+      "translation": "Pilgrimage",
+      "category": "Islamic Terms",
+      "image": "pilgrimage.jpg",
+      "voice_ar": "pilgrimage_ar.mp3",
+      "voice_en": "pilgrimage_en.mp3"
+    },
+    {
+      "id": 395,
+      "word": "وُضُوء",
+      "translation": "Ablution",
+      "category": "Islamic Terms",
+      "image": "ablution.jpg",
+      "voice_ar": "ablution_ar.mp3",
+      "voice_en": "ablution_en.mp3"
+    },
+    {
+      "id": 396,
+      "word": "مَسْجِد",
+      "translation": "Mosque",
+      "category": "Islamic Terms",
+      "image": "mosque.jpg",
+      "voice_ar": "mosque_ar.mp3",
+      "voice_en": "mosque_en.mp3"
+    },
+    {
+      "id": 397,
+      "word": "قُرْآن",
+      "translation": "Quran",
+      "category": "Islamic Terms",
+      "image": "quran.jpg",
+      "voice_ar": "quran_ar.mp3",
+      "voice_en": "quran_en.mp3"
+    },
+    {
+      "id": 398,
+      "word": "سُنَّة",
+      "translation": "Sunnah",
+      "category": "Islamic Terms",
+      "image": "sunnah.jpg",
+      "voice_ar": "sunnah_ar.mp3",
+      "voice_en": "sunnah_en.mp3"
+    },
+    {
+      "id": 399,
+      "word": "حَدِيث",
+      "translation": "Hadith",
+      "category": "Islamic Terms",
+      "image": "hadith.jpg",
+      "voice_ar": "hadith_ar.mp3",
+      "voice_en": "hadith_en.mp3"
+    },
+    {
+      "id": 400,
+      "word": "إِمَام",
+      "translation": "Imam",
+      "category": "Islamic Terms",
+      "image": "imam.jpg",
+      "voice_ar": "imam_ar.mp3",
+      "voice_en": "imam_en.mp3"
+    },
+    {
+      "id": 401,
+      "word": "أَذَان",
+      "translation": "Call to prayer",
+      "category": "Islamic Terms",
+      "image": "call_to_prayer.jpg",
+      "voice_ar": "call_to_prayer_ar.mp3",
+      "voice_en": "call_to_prayer_en.mp3"
+    },
+    {
+      "id": 402,
+      "word": "قِبْلَة",
+      "translation": "Qibla",
+      "category": "Islamic Terms",
+      "image": "qibla.jpg",
+      "voice_ar": "qibla_ar.mp3",
+      "voice_en": "qibla_en.mp3"
+    },
+    {
+      "id": 403,
+      "word": "سُبْحَانَ الله",
+      "translation": "Glory be to Allah",
+      "category": "Islamic Terms",
+      "image": "glory_be_to_allah.jpg",
+      "voice_ar": "glory_be_to_allah_ar.mp3",
+      "voice_en": "glory_be_to_allah_en.mp3"
+    },
+    {
+      "id": 404,
+      "word": "الحَمْدُ لله",
+      "translation": "Praise be to Allah",
+      "category": "Islamic Terms",
+      "image": "praise_be_to_allah.jpg",
+      "voice_ar": "praise_be_to_allah_ar.mp3",
+      "voice_en": "praise_be_to_allah_en.mp3"
+    },
+    {
+      "id": 405,
+      "word": "الله أَكْبَر",
+      "translation": "Allah is the Greatest",
+      "category": "Islamic Terms",
+      "image": "allah_is_the_greatest.jpg",
+      "voice_ar": "allah_is_the_greatest_ar.mp3",
+      "voice_en": "allah_is_the_greatest_en.mp3"
+    },
+    {
+      "id": 406,
+      "word": "مَغْرِب",
+      "translation": "Maghrib (sunset prayer)",
+      "category": "Islamic Terms",
+      "image": "maghrib_(sunset_prayer).jpg",
+      "voice_ar": "maghrib_(sunset_prayer)_ar.mp3",
+      "voice_en": "maghrib_(sunset_prayer)_en.mp3"
+    },
+    {
+      "id": 407,
+      "word": "فَجْر",
+      "translation": "Fajr (dawn prayer)",
+      "category": "Islamic Terms",
+      "image": "fajr_(dawn_prayer).jpg",
+      "voice_ar": "fajr_(dawn_prayer)_ar.mp3",
+      "voice_en": "fajr_(dawn_prayer)_en.mp3"
+    },
+    {
+      "id": 408,
+      "word": "إِسْلَام",
+      "translation": "Islam",
+      "category": "Islamic Terms",
+      "image": "islam.jpg",
+      "voice_ar": "islam_ar.mp3",
+      "voice_en": "islam_en.mp3"
+    },
+    {
+      "id": 409,
+      "word": "مُسْلِم",
+      "translation": "Muslim",
+      "category": "Islamic Terms",
+      "image": "muslim.jpg",
+      "voice_ar": "muslim_ar.mp3",
+      "voice_en": "muslim_en.mp3"
+    },
+    {
+      "id": 410,
+      "word": "دُعَاء",
+      "translation": "Supplication",
+      "category": "Islamic Terms",
+      "image": "supplication.jpg",
+      "voice_ar": "supplication_ar.mp3",
+      "voice_en": "supplication_en.mp3"
+    },
+    {
+      "id": 411,
+      "word": "اِفْتَح الكِتَاب",
+      "translation": "Open the book",
+      "category": "Classroom Instructions",
+      "image": "open_the_book.jpg",
+      "voice_ar": "open_the_book_ar.mp3",
+      "voice_en": "open_the_book_en.mp3"
+    },
+    {
+      "id": 412,
+      "word": "اِقْرَأ",
+      "translation": "Read",
+      "category": "Classroom Instructions",
+      "image": "read.jpg",
+      "voice_ar": "read_ar.mp3",
+      "voice_en": "read_en.mp3"
+    },
+    {
+      "id": 413,
+      "word": "اُكْتُب",
+      "translation": "Write",
+      "category": "Classroom Instructions",
+      "image": "write.jpg",
+      "voice_ar": "write_ar.mp3",
+      "voice_en": "write_en.mp3"
+    },
+    {
+      "id": 414,
+      "word": "اِسْمَع",
+      "translation": "Listen",
+      "category": "Classroom Instructions",
+      "image": "listen.jpg",
+      "voice_ar": "listen_ar.mp3",
+      "voice_en": "listen_en.mp3"
+    },
+    {
+      "id": 415,
+      "word": "اِرْفَع يَدَك",
+      "translation": "Raise your hand",
+      "category": "Classroom Instructions",
+      "image": "raise_your_hand.jpg",
+      "voice_ar": "raise_your_hand_ar.mp3",
+      "voice_en": "raise_your_hand_en.mp3"
+    },
+    {
+      "id": 416,
+      "word": "اِجْلِس",
+      "translation": "Sit down",
+      "category": "Classroom Instructions",
+      "image": "sit_down.jpg",
+      "voice_ar": "sit_down_ar.mp3",
+      "voice_en": "sit_down_en.mp3"
+    },
+    {
+      "id": 417,
+      "word": "قِف",
+      "translation": "Stand up",
+      "category": "Classroom Instructions",
+      "image": "stand_up.jpg",
+      "voice_ar": "stand_up_ar.mp3",
+      "voice_en": "stand_up_en.mp3"
+    },
+    {
+      "id": 418,
+      "word": "أَجِب",
+      "translation": "Answer",
+      "category": "Classroom Instructions",
+      "image": "answer.jpg",
+      "voice_ar": "answer_ar.mp3",
+      "voice_en": "answer_en.mp3"
+    },
+    {
+      "id": 419,
+      "word": "اسْكُت",
+      "translation": "Be quiet",
+      "category": "Classroom Instructions",
+      "image": "be_quiet.jpg",
+      "voice_ar": "be_quiet_ar.mp3",
+      "voice_en": "be_quiet_en.mp3"
+    },
+    {
+      "id": 420,
+      "word": "اِرْسُم",
+      "translation": "Draw",
+      "category": "Classroom Instructions",
+      "image": "draw.jpg",
+      "voice_ar": "draw_ar.mp3",
+      "voice_en": "draw_en.mp3"
+    },
+    {
+      "id": 421,
+      "word": "لَوِّن",
+      "translation": "Color",
+      "category": "Classroom Instructions",
+      "image": "color.jpg",
+      "voice_ar": "color_ar.mp3",
+      "voice_en": "color_en.mp3"
+    },
+    {
+      "id": 422,
+      "word": "اِحْفَظ",
+      "translation": "Memorize",
+      "category": "Classroom Instructions",
+      "image": "memorize.jpg",
+      "voice_ar": "memorize_ar.mp3",
+      "voice_en": "memorize_en.mp3"
+    },
+    {
+      "id": 423,
+      "word": "سَاعِد زَمِيلَك",
+      "translation": "Help your classmate",
+      "category": "Classroom Instructions",
+      "image": "help_your_classmate.jpg",
+      "voice_ar": "help_your_classmate_ar.mp3",
+      "voice_en": "help_your_classmate_en.mp3"
+    },
+    {
+      "id": 424,
+      "word": "كَرِّر",
+      "translation": "Repeat",
+      "category": "Classroom Instructions",
+      "image": "repeat.jpg",
+      "voice_ar": "repeat_ar.mp3",
+      "voice_en": "repeat_en.mp3"
+    },
+    {
+      "id": 425,
+      "word": "اِمْسَح السَّبُّورَة",
+      "translation": "Wipe the board",
+      "category": "Classroom Instructions",
+      "image": "wipe_the_board.jpg",
+      "voice_ar": "wipe_the_board_ar.mp3",
+      "voice_en": "wipe_the_board_en.mp3"
+    },
+    {
+      "id": 426,
+      "word": "اِسْتَعِد",
+      "translation": "Get ready",
+      "category": "Classroom Instructions",
+      "image": "get_ready.jpg",
+      "voice_ar": "get_ready_ar.mp3",
+      "voice_en": "get_ready_en.mp3"
+    },
+    {
+      "id": 427,
+      "word": "اِغْلِق الكِتَاب",
+      "translation": "Close the book",
+      "category": "Classroom Instructions",
+      "image": "close_the_book.jpg",
+      "voice_ar": "close_the_book_ar.mp3",
+      "voice_en": "close_the_book_en.mp3"
+    },
+    {
+      "id": 428,
+      "word": "تَوَقَّف",
+      "translation": "Stop",
+      "category": "Classroom Instructions",
+      "image": "stop.jpg",
+      "voice_ar": "stop_ar.mp3",
+      "voice_en": "stop_en.mp3"
+    },
+    {
+      "id": 429,
+      "word": "تَقَدَّم",
+      "translation": "Move forward",
+      "category": "Classroom Instructions",
+      "image": "move_forward.jpg",
+      "voice_ar": "move_forward_ar.mp3",
+      "voice_en": "move_forward_en.mp3"
+    },
+    {
+      "id": 430,
+      "word": "اِجْلِس بِهُدُوء",
+      "translation": "Sit quietly",
+      "category": "Classroom Instructions",
+      "image": "sit_quietly.jpg",
+      "voice_ar": "sit_quietly_ar.mp3",
+      "voice_en": "sit_quietly_en.mp3"
+    }
+  ],
+  "alphabet": [
+    {
+      "id": 1001,
+      "letter": "أ",
+      "name_en": "Alif",
+      "voice_ar": "alif_ar.mp3",
+      "voice_en": "alif_en.mp3",
+      "image": "alif.png"
+    },
+    {
+      "id": 1002,
+      "letter": "ب",
+      "name_en": "Baa",
+      "voice_ar": "baa_ar.mp3",
+      "voice_en": "baa_en.mp3",
+      "image": "baa.png"
+    },
+    {
+      "id": 1003,
+      "letter": "ت",
+      "name_en": "Taa",
+      "voice_ar": "taa_ar.mp3",
+      "voice_en": "taa_en.mp3",
+      "image": "taa.png"
+    },
+    {
+      "id": 1004,
+      "letter": "ث",
+      "name_en": "Thaa",
+      "voice_ar": "thaa_ar.mp3",
+      "voice_en": "thaa_en.mp3",
+      "image": "thaa.png"
+    },
+    {
+      "id": 1005,
+      "letter": "ج",
+      "name_en": "Jeem",
+      "voice_ar": "jeem_ar.mp3",
+      "voice_en": "jeem_en.mp3",
+      "image": "jeem.png"
+    },
+    {
+      "id": 1006,
+      "letter": "ح",
+      "name_en": "Haa",
+      "voice_ar": "haa_ar.mp3",
+      "voice_en": "haa_en.mp3",
+      "image": "haa.png"
+    },
+    {
+      "id": 1007,
+      "letter": "خ",
+      "name_en": "Khaa",
+      "voice_ar": "khaa_ar.mp3",
+      "voice_en": "khaa_en.mp3",
+      "image": "khaa.png"
+    },
+    {
+      "id": 1008,
+      "letter": "د",
+      "name_en": "Dal",
+      "voice_ar": "dal_ar.mp3",
+      "voice_en": "dal_en.mp3",
+      "image": "dal.png"
+    },
+    {
+      "id": 1009,
+      "letter": "ذ",
+      "name_en": "Thal",
+      "voice_ar": "thal_ar.mp3",
+      "voice_en": "thal_en.mp3",
+      "image": "thal.png"
+    },
+    {
+      "id": 1010,
+      "letter": "ر",
+      "name_en": "Raa",
+      "voice_ar": "raa_ar.mp3",
+      "voice_en": "raa_en.mp3",
+      "image": "raa.png"
+    },
+    {
+      "id": 1011,
+      "letter": "ز",
+      "name_en": "Zay",
+      "voice_ar": "zay_ar.mp3",
+      "voice_en": "zay_en.mp3",
+      "image": "zay.png"
+    },
+    {
+      "id": 1012,
+      "letter": "س",
+      "name_en": "Seen",
+      "voice_ar": "seen_ar.mp3",
+      "voice_en": "seen_en.mp3",
+      "image": "seen.png"
+    },
+    {
+      "id": 1013,
+      "letter": "ش",
+      "name_en": "Sheen",
+      "voice_ar": "sheen_ar.mp3",
+      "voice_en": "sheen_en.mp3",
+      "image": "sheen.png"
+    },
+    {
+      "id": 1014,
+      "letter": "ص",
+      "name_en": "Saad",
+      "voice_ar": "saad_ar.mp3",
+      "voice_en": "saad_en.mp3",
+      "image": "saad.png"
+    },
+    {
+      "id": 1015,
+      "letter": "ض",
+      "name_en": "Daad",
+      "voice_ar": "daad_ar.mp3",
+      "voice_en": "daad_en.mp3",
+      "image": "daad.png"
+    },
+    {
+      "id": 1016,
+      "letter": "ط",
+      "name_en": "Taa'",
+      "voice_ar": "taa'_ar.mp3",
+      "voice_en": "taa'_en.mp3",
+      "image": "taa'.png"
+    },
+    {
+      "id": 1017,
+      "letter": "ظ",
+      "name_en": "Zaa",
+      "voice_ar": "zaa_ar.mp3",
+      "voice_en": "zaa_en.mp3",
+      "image": "zaa.png"
+    },
+    {
+      "id": 1018,
+      "letter": "ع",
+      "name_en": "Ayn",
+      "voice_ar": "ayn_ar.mp3",
+      "voice_en": "ayn_en.mp3",
+      "image": "ayn.png"
+    },
+    {
+      "id": 1019,
+      "letter": "غ",
+      "name_en": "Ghayn",
+      "voice_ar": "ghayn_ar.mp3",
+      "voice_en": "ghayn_en.mp3",
+      "image": "ghayn.png"
+    },
+    {
+      "id": 1020,
+      "letter": "ف",
+      "name_en": "Faa",
+      "voice_ar": "faa_ar.mp3",
+      "voice_en": "faa_en.mp3",
+      "image": "faa.png"
+    },
+    {
+      "id": 1021,
+      "letter": "ق",
+      "name_en": "Qaaf",
+      "voice_ar": "qaaf_ar.mp3",
+      "voice_en": "qaaf_en.mp3",
+      "image": "qaaf.png"
+    },
+    {
+      "id": 1022,
+      "letter": "ك",
+      "name_en": "Kaaf",
+      "voice_ar": "kaaf_ar.mp3",
+      "voice_en": "kaaf_en.mp3",
+      "image": "kaaf.png"
+    },
+    {
+      "id": 1023,
+      "letter": "ل",
+      "name_en": "Laam",
+      "voice_ar": "laam_ar.mp3",
+      "voice_en": "laam_en.mp3",
+      "image": "laam.png"
+    },
+    {
+      "id": 1024,
+      "letter": "م",
+      "name_en": "Meem",
+      "voice_ar": "meem_ar.mp3",
+      "voice_en": "meem_en.mp3",
+      "image": "meem.png"
+    },
+    {
+      "id": 1025,
+      "letter": "ن",
+      "name_en": "Noon",
+      "voice_ar": "noon_ar.mp3",
+      "voice_en": "noon_en.mp3",
+      "image": "noon.png"
+    },
+    {
+      "id": 1026,
+      "letter": "هـ",
+      "name_en": "Haa'",
+      "voice_ar": "haa'_ar.mp3",
+      "voice_en": "haa'_en.mp3",
+      "image": "haa'.png"
+    },
+    {
+      "id": 1027,
+      "letter": "و",
+      "name_en": "Waw",
+      "voice_ar": "waw_ar.mp3",
+      "voice_en": "waw_en.mp3",
+      "image": "waw.png"
+    },
+    {
+      "id": 1028,
+      "letter": "ي",
+      "name_en": "Yaa",
+      "voice_ar": "yaa_ar.mp3",
+      "voice_en": "yaa_en.mp3",
+      "image": "yaa.png"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Potato'?",
+      "question_ar": "ما الكلمة العربية لـ 'Potato'؟",
+      "choices": [
+        "بَطَاطَا",
+        "جُنْدِي",
+        "أَخْضَر",
+        "مِمْحَاة"
+      ],
+      "correct_answer": "بَطَاطَا",
+      "category": "Fruits and Vegetables"
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Mechanic'?",
+      "question_ar": "ما الكلمة العربية لـ 'Mechanic'؟",
+      "choices": [
+        "حِنْطَة",
+        "مِيكَانِيكِي",
+        "فِضِّي",
+        "رَخِيص"
+      ],
+      "correct_answer": "مِيكَانِيكِي",
+      "category": "Professions"
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Seat'?",
+      "question_ar": "ما الكلمة العربية لـ 'Seat'؟",
+      "choices": [
+        "قِطَار",
+        "فِبْرَايِر",
+        "مَقْعَد",
+        "مُبْتَسِم"
+      ],
+      "correct_answer": "مَقْعَد",
+      "category": "School Supplies"
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Lightning'?",
+      "question_ar": "ما الكلمة العربية لـ 'Lightning'؟",
+      "choices": [
+        "خَمْسَةَ عَشَر",
+        "بَرْق",
+        "مُنْحَنٍ",
+        "اُكْتُب"
+      ],
+      "correct_answer": "بَرْق",
+      "category": "Weather"
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Go'?",
+      "question_ar": "ما الكلمة العربية لـ 'Go'؟",
+      "choices": [
+        "بِنْت",
+        "صَوْم",
+        "مَسْرُور",
+        "يَذْهَب"
+      ],
+      "correct_answer": "يَذْهَب",
+      "category": "Daily Verbs"
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Banana'?",
+      "question_ar": "ما الكلمة العربية لـ 'Banana'؟",
+      "choices": [
+        "أَرْبَعَة",
+        "مُحِبّ",
+        "مَوْز",
+        "سَنَة"
+      ],
+      "correct_answer": "مَوْز",
+      "category": "Fruits and Vegetables"
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Relaxed'?",
+      "question_ar": "ما الكلمة العربية لـ 'Relaxed'؟",
+      "choices": [
+        "مُسْتَرْخٍ",
+        "مُبَرْمِج",
+        "مُحَامٍ",
+        "سَتَائِر"
+      ],
+      "correct_answer": "مُسْتَرْخٍ",
+      "category": "Emotions"
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Early'?",
+      "question_ar": "ما الكلمة العربية لـ 'Early'؟",
+      "choices": [
+        "حَقِيبَة",
+        "مُمَرِّض",
+        "هَاتِف",
+        "بَاكِرًا"
+      ],
+      "correct_answer": "بَاكِرًا",
+      "category": "Time"
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Semi-regular'?",
+      "question_ar": "ما الكلمة العربية لـ 'Semi-regular'؟",
+      "choices": [
+        "تَوْقِيت",
+        "تَوَقَّف",
+        "أَصَابِع",
+        "شِبْه مُنْتَظِم"
+      ],
+      "correct_answer": "شِبْه مُنْتَظِم",
+      "category": "Shapes"
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Sunnah'?",
+      "question_ar": "ما الكلمة العربية لـ 'Sunnah'؟",
+      "choices": [
+        "سُنَّة",
+        "بَيْت",
+        "ظُهْر",
+        "جِسْر"
+      ],
+      "correct_answer": "سُنَّة",
+      "category": "Islamic Terms"
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Towel'?",
+      "question_ar": "ما الكلمة العربية لـ 'Towel'؟",
+      "choices": [
+        "مِنْشَفَة",
+        "حَفِيد",
+        "جَمَل",
+        "رَأْس"
+      ],
+      "correct_answer": "مِنْشَفَة",
+      "category": "Home Items"
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Teacher'?",
+      "question_ar": "ما الكلمة العربية لـ 'Teacher'؟",
+      "choices": [
+        "شَاطِئ",
+        "مُعَلِّم",
+        "سَاعَة",
+        "مَمَرّ"
+      ],
+      "correct_answer": "مُعَلِّم",
+      "category": "Professions"
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Fifteen'?",
+      "question_ar": "ما الكلمة العربية لـ 'Fifteen'؟",
+      "choices": [
+        "جِسْر",
+        "مَايُو",
+        "خُماسي",
+        "خَمْسَةَ عَشَر"
+      ],
+      "correct_answer": "خَمْسَةَ عَشَر",
+      "category": "Numbers"
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Pharmacy'?",
+      "question_ar": "ما الكلمة العربية لـ 'Pharmacy'؟",
+      "choices": [
+        "سُداسي",
+        "صَيْدَلِيَّة",
+        "قِبْلَة",
+        "مُحْبِط"
+      ],
+      "correct_answer": "صَيْدَلِيَّة",
+      "category": "Places"
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Rainy'?",
+      "question_ar": "ما الكلمة العربية لـ 'Rainy'؟",
+      "choices": [
+        "اِبْن",
+        "غَالٍ",
+        "مُمْطِر",
+        "سَبَانِخ"
+      ],
+      "correct_answer": "مُمْطِر",
+      "category": "Weather"
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Dog'?",
+      "question_ar": "ما الكلمة العربية لـ 'Dog'؟",
+      "choices": [
+        "سَعِيد",
+        "مَطْعَم",
+        "تِسْعَةَ عَشَر",
+        "كَلْب"
+      ],
+      "correct_answer": "كَلْب",
+      "category": "Animals"
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Nose'?",
+      "question_ar": "ما الكلمة العربية لـ 'Nose'؟",
+      "choices": [
+        "مِسْطَرَة",
+        "مَمَرّ",
+        "أَنْف",
+        "يَمْشِي"
+      ],
+      "correct_answer": "أَنْف",
+      "category": "Body Parts"
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Eight'?",
+      "question_ar": "ما الكلمة العربية لـ 'Eight'؟",
+      "choices": [
+        "غَالٍ",
+        "ثَمَانِيَة",
+        "مُبْتَهِج",
+        "مَرِيض"
+      ],
+      "correct_answer": "ثَمَانِيَة",
+      "category": "Numbers"
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Nail'?",
+      "question_ar": "ما الكلمة العربية لـ 'Nail'؟",
+      "choices": [
+        "ظُفْر",
+        "يَتَكَلَّم",
+        "بُنْفُسْجِي",
+        "مِبْرَاة"
+      ],
+      "correct_answer": "ظُفْر",
+      "category": "Body Parts"
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Wake up'?",
+      "question_ar": "ما الكلمة العربية لـ 'Wake up'؟",
+      "choices": [
+        "عِشْرُون",
+        "زاوِيَة",
+        "خُماسي",
+        "يَسْتَيْقِظ"
+      ],
+      "correct_answer": "يَسْتَيْقِظ",
+      "category": "Daily Verbs"
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Crocodile'?",
+      "question_ar": "ما الكلمة العربية لـ 'Crocodile'؟",
+      "choices": [
+        "لَوْحَة مَفَاتِيح",
+        "رُكْبَة",
+        "خَائِف",
+        "تِمْسَاح"
+      ],
+      "correct_answer": "تِمْسَاح",
+      "category": "Animals"
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Horse'?",
+      "question_ar": "ما الكلمة العربية لـ 'Horse'؟",
+      "choices": [
+        "مَطْعَم",
+        "حَفِيد",
+        "وُضُوء",
+        "حِصَان"
+      ],
+      "correct_answer": "حِصَان",
+      "category": "Animals"
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Tired'?",
+      "question_ar": "ما الكلمة العربية لـ 'Tired'؟",
+      "choices": [
+        "بَاكِرًا",
+        "مُتَعَب",
+        "مُحَاسِب",
+        "مُوَظَّف"
+      ],
+      "correct_answer": "مُتَعَب",
+      "category": "Emotions"
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Second'?",
+      "question_ar": "ما الكلمة العربية لـ 'Second'؟",
+      "choices": [
+        "سَمَّاعَة",
+        "يَوْمِيًّا",
+        "يَوْم",
+        "ثَانِيَة"
+      ],
+      "correct_answer": "ثَانِيَة",
+      "category": "Time"
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Husband'?",
+      "question_ar": "ما الكلمة العربية لـ 'Husband'؟",
+      "choices": [
+        "مُتَوَتِّر",
+        "زَوْج",
+        "مُرَبَّع",
+        "سَرِيع"
+      ],
+      "correct_answer": "زَوْج",
+      "category": "Family"
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Cloudy'?",
+      "question_ar": "ما الكلمة العربية لـ 'Cloudy'؟",
+      "choices": [
+        "بَيْضَاوِي",
+        "غَائِم",
+        "خَمْسَةَ عَشَر",
+        "أَصْفَر"
+      ],
+      "correct_answer": "غَائِم",
+      "category": "Weather"
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Granddaughter'?",
+      "question_ar": "ما الكلمة العربية لـ 'Granddaughter'؟",
+      "choices": [
+        "عُصْفُور",
+        "حَفِيدَة",
+        "مُبَرْمِج",
+        "شَمَّام"
+      ],
+      "correct_answer": "حَفِيدَة",
+      "category": "Family"
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Answer'?",
+      "question_ar": "ما الكلمة العربية لـ 'Answer'؟",
+      "choices": [
+        "ثَمَانِيَة",
+        "فَرَاوِلَة",
+        "مُتَأَخِّر",
+        "يُجِيب"
+      ],
+      "correct_answer": "يُجِيب",
+      "category": "Daily Verbs"
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Minute'?",
+      "question_ar": "ما الكلمة العربية لـ 'Minute'؟",
+      "choices": [
+        "شَمَّام",
+        "دَقِيقَة",
+        "مُدَّة",
+        "كُرْسِي"
+      ],
+      "correct_answer": "دَقِيقَة",
+      "category": "Time"
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Car'?",
+      "question_ar": "ما الكلمة العربية لـ 'Car'؟",
+      "choices": [
+        "سَيَّارَة",
+        "طَبَّاخ",
+        "فَاتِح",
+        "يَجْلِس"
+      ],
+      "correct_answer": "سَيَّارَة",
+      "category": "Transportation"
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Eleven'?",
+      "question_ar": "ما الكلمة العربية لـ 'Eleven'؟",
+      "choices": [
+        "أَبْرِيل",
+        "أَصَابِع",
+        "ثَمَانِيَةَ عَشَر",
+        "أَحَدَ عَشَر"
+      ],
+      "correct_answer": "أَحَدَ عَشَر",
+      "category": "Numbers"
+    },
+    {
+      "id": 32,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Hour'?",
+      "question_ar": "ما الكلمة العربية لـ 'Hour'؟",
+      "choices": [
+        "فَنَّان",
+        "سَاعَة",
+        "صَوْم",
+        "عِشْرُون"
+      ],
+      "correct_answer": "سَاعَة",
+      "category": "Time"
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Square'?",
+      "question_ar": "ما الكلمة العربية لـ 'Square'؟",
+      "choices": [
+        "كُرْسِي",
+        "إِعْصَار",
+        "قِف",
+        "مُرَبَّع"
+      ],
+      "correct_answer": "مُرَبَّع",
+      "category": "Shapes"
+    },
+    {
+      "id": 34,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Fish'?",
+      "question_ar": "ما الكلمة العربية لـ 'Fish'؟",
+      "choices": [
+        "مَسْجِد",
+        "سَمَكَة",
+        "رَام",
+        "قَصِير"
+      ],
+      "correct_answer": "سَمَكَة",
+      "category": "Animals"
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Open the book'?",
+      "question_ar": "ما الكلمة العربية لـ 'Open the book'؟",
+      "choices": [
+        "سَاعَة",
+        "حَدِيقَة",
+        "هَادِئ",
+        "اِفْتَح الكِتَاب"
+      ],
+      "correct_answer": "اِفْتَح الكِتَاب",
+      "category": "Classroom Instructions"
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Face'?",
+      "question_ar": "ما الكلمة العربية لـ 'Face'؟",
+      "choices": [
+        "عَائِلَة",
+        "ثَانِيَة",
+        "مَسْجِد",
+        "وَجْه"
+      ],
+      "correct_answer": "وَجْه",
+      "category": "Body Parts"
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Holiday'?",
+      "question_ar": "ما الكلمة العربية لـ 'Holiday'؟",
+      "choices": [
+        "رَأْس",
+        "عُطْلَة",
+        "دِيسَمْبَر",
+        "زَوْجَة"
+      ],
+      "correct_answer": "عُطْلَة",
+      "category": "Days of the Week"
+    },
+    {
+      "id": 38,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Elephant'?",
+      "question_ar": "ما الكلمة العربية لـ 'Elephant'؟",
+      "choices": [
+        "فِيل",
+        "حَاسُوب",
+        "عَمّ",
+        "فَلَّاح"
+      ],
+      "correct_answer": "فِيل",
+      "category": "Animals"
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Autumn'?",
+      "question_ar": "ما الكلمة العربية لـ 'Autumn'؟",
+      "choices": [
+        "دِيسَمْبَر",
+        "حَدِيقَة",
+        "خَرِيف",
+        "حِصَان"
+      ],
+      "correct_answer": "خَرِيف",
+      "category": "Months of the Year"
+    },
+    {
+      "id": 40,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Call to prayer'?",
+      "question_ar": "ما الكلمة العربية لـ 'Call to prayer'؟",
+      "choices": [
+        "طِفْل",
+        "أَذَان",
+        "دَائِرَة",
+        "اِسْتَعِد"
+      ],
+      "correct_answer": "أَذَان",
+      "category": "Islamic Terms"
+    },
+    {
+      "id": 41,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Chicken'?",
+      "question_ar": "ما الكلمة العربية لـ 'Chicken'؟",
+      "choices": [
+        "وَجْه",
+        "مُتَعَدِّد الأَلْوَان",
+        "طَاوِلَة",
+        "دَجَاجَة"
+      ],
+      "correct_answer": "دَجَاجَة",
+      "category": "Animals"
+    },
+    {
+      "id": 42,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Cold'?",
+      "question_ar": "ما الكلمة العربية لـ 'Cold'؟",
+      "choices": [
+        "بَارِد",
+        "اِرْسُم",
+        "قِطّ",
+        "أَرْبَعَةَ عَشَر"
+      ],
+      "correct_answer": "بَارِد",
+      "category": "Weather"
+    },
+    {
+      "id": 43,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Curve'?",
+      "question_ar": "ما الكلمة العربية لـ 'Curve'؟",
+      "choices": [
+        "مُنْحَنٍ",
+        "يَشْرَب",
+        "أَصْفَر",
+        "فَرَاوِلَة"
+      ],
+      "correct_answer": "مُنْحَنٍ",
+      "category": "Shapes"
+    },
+    {
+      "id": 44,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Park'?",
+      "question_ar": "ما الكلمة العربية لـ 'Park'؟",
+      "choices": [
+        "حَدِيقَة",
+        "شِبْه مُنْتَظِم",
+        "دَرَّاجَة",
+        "بَعْد"
+      ],
+      "correct_answer": "حَدِيقَة",
+      "category": "Places"
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Pilgrimage'?",
+      "question_ar": "ما الكلمة العربية لـ 'Pilgrimage'؟",
+      "choices": [
+        "الخَمِيس",
+        "حَجّ",
+        "اِحْفَظ",
+        "مِمْحَاة"
+      ],
+      "correct_answer": "حَجّ",
+      "category": "Islamic Terms"
+    },
+    {
+      "id": 46,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Gold'?",
+      "question_ar": "ما الكلمة العربية لـ 'Gold'؟",
+      "choices": [
+        "غَالٍ",
+        "حَفِيدَة",
+        "ذَهَبِي",
+        "يَقْرَأ"
+      ],
+      "correct_answer": "ذَهَبِي",
+      "category": "Colors"
+    },
+    {
+      "id": 47,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Soap'?",
+      "question_ar": "ما الكلمة العربية لـ 'Soap'؟",
+      "choices": [
+        "صَابُون",
+        "الجُمُعَة",
+        "سَبُّورَة",
+        "مَوْقِف"
+      ],
+      "correct_answer": "صَابُون",
+      "category": "Home Items"
+    },
+    {
+      "id": 48,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Hot'?",
+      "question_ar": "ما الكلمة العربية لـ 'Hot'؟",
+      "choices": [
+        "مُسْتَرْخٍ",
+        "صَلَاة",
+        "حَارّ",
+        "يَأْكُل"
+      ],
+      "correct_answer": "حَارّ",
+      "category": "Weather"
+    },
+    {
+      "id": 49,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Computer'?",
+      "question_ar": "ما الكلمة العربية لـ 'Computer'؟",
+      "choices": [
+        "طَاوِلَة",
+        "حَاسُوب",
+        "دَقِيقَة",
+        "تِسْعَة"
+      ],
+      "correct_answer": "حَاسُوب",
+      "category": "School Supplies"
+    },
+    {
+      "id": 50,
+      "type": "multiple_choice",
+      "question_en": "What is the Arabic word for 'Write'?",
+      "question_ar": "ما الكلمة العربية لـ 'Write'؟",
+      "choices": [
+        "ذِئْب",
+        "اُكْتُب",
+        "دَجَاجَة",
+        "هُطُول"
+      ],
+      "correct_answer": "اُكْتُب",
+      "category": "Classroom Instructions"
+    }
+  ],
+  "arrange_sentences": [
+    {
+      "id": 1,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أنا أحب القهوة",
+      "shuffled": [
+        "أحب",
+        "أنا",
+        "القهوة"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "هي تذهب إلى المدرسة",
+      "shuffled": [
+        "المدرسة",
+        "تذهب",
+        "هي",
+        "إلى"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "هو يقرأ كتابًا جديدًا",
+      "shuffled": [
+        "كتابًا",
+        "هو",
+        "يقرأ",
+        "جديدًا"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "السلام عليكم ورحمة الله",
+      "shuffled": [
+        "الله",
+        "السلام",
+        "ورحمة",
+        "عليكم"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "متى تبدأ المدرسة؟",
+      "shuffled": [
+        "متى",
+        "المدرسة؟",
+        "تبدأ"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أبي يعمل في المستشفى",
+      "shuffled": [
+        "يعمل",
+        "أبي",
+        "المستشفى",
+        "في"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "الجو اليوم جميل",
+      "shuffled": [
+        "اليوم",
+        "جميل",
+        "الجو"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أنا أدرس اللغة العربية",
+      "shuffled": [
+        "العربية",
+        "أدرس",
+        "اللغة",
+        "أنا"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أين تقع مكة؟",
+      "shuffled": [
+        "أين",
+        "مكة؟",
+        "تقع"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أنا أعيش في مصر",
+      "shuffled": [
+        "أعيش",
+        "مصر",
+        "أنا",
+        "في"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أريد أن آكل تفاحة",
+      "shuffled": [
+        "آكل",
+        "أريد",
+        "تفاحة",
+        "أن"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "كم سعر هذا القميص؟",
+      "shuffled": [
+        "سعر",
+        "القميص؟",
+        "كم",
+        "هذا"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "الساعة الآن التاسعة",
+      "shuffled": [
+        "الآن",
+        "التاسعة",
+        "الساعة"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "القطة نائمة على الكرسي",
+      "shuffled": [
+        "القطة",
+        "الكرسي",
+        "على",
+        "نائمة"
+      ]
+    },
+    {
+      "id": 15,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "السماء صافية اليوم",
+      "shuffled": [
+        "صافية",
+        "السماء",
+        "اليوم"
+      ]
+    },
+    {
+      "id": 16,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "لدي أخ صغير",
+      "shuffled": [
+        "أخ",
+        "صغير",
+        "لدي"
+      ]
+    },
+    {
+      "id": 17,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أمي تطبخ طعامًا لذيذًا",
+      "shuffled": [
+        "لذيذًا",
+        "طعامًا",
+        "أمي",
+        "تطبخ"
+      ]
+    },
+    {
+      "id": 18,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أنا أكتب الواجب الآن",
+      "shuffled": [
+        "أكتب",
+        "الآن",
+        "أنا",
+        "الواجب"
+      ]
+    },
+    {
+      "id": 19,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "ركبت الحافلة إلى المدينة",
+      "shuffled": [
+        "ركبت",
+        "إلى",
+        "المدينة",
+        "الحافلة"
+      ]
+    },
+    {
+      "id": 20,
+      "type": "arrange",
+      "category": "daily",
+      "correct": "أصلي الفجر كل يوم",
+      "shuffled": [
+        "كل",
+        "أصلي",
+        "يوم",
+        "الفجر"
+      ]
+    }
+  ]
+}
